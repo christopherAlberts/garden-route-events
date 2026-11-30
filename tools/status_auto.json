@@ -1,20 +1,4 @@
 {
- "2026-10-10-tsitsikamma-manor-colour-festival": [
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/393493-tsitsikamma-manor-colour-festival/#tickets"
-  ],
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/393493-tsitsikamma-manor-colour-festival/"
-  ]
- ],
- "2026-11-28-vinyl-krispies-bassline-society-rooftop-session": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/400823-vinyl-krispies-pili-pili-sedgefield/"
-  ]
- ],
  "2026-12-11-icons-cup-south-africa-2026-celebrity-golf-match-p": [
   [
    "sold out",
@@ -25,6 +9,12 @@
   [
    "cancelled",
    "page text: 'This event has been cancelled' @ https://itickets.co.za/events/486591"
+  ]
+ ],
+ "2026-12-22-tillie-mathilda-amanda-strydom-je-ani-swiegelaar": [
+  [
+   "cancelled",
+   "page text: 'This event has been cancelled' @ https://itickets.co.za/events/486202"
   ]
  ],
  "2026-12-29-black-cat-bones-bam-bam-brown-live-in-knysna-bette": [
@@ -39,80 +29,36 @@
    "title/notes"
   ]
  ],
- "2026-11-24-jade-olivia-mia-lord-and-friends": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407256-jade-olivia-mia-lord-and-friends/#tickets"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407256-jade-olivia-mia-lord-and-friends/"
-  ]
- ],
- "2026-11-25-offset-events": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408316-offset-events/"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408316-offset-events/#tickets"
-  ]
- ],
- "2026-11-28-sisonke": [
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/376329-sisonke/"
-  ],
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/376329-sisonke/#tickets"
-  ]
- ],
- "2026-11-28-chunky-2026-southerntip-psychedelic": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397947-chunky-2026-southerntip-psychedelic/#tickets"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397947-chunky-2026-southerntip-psychedelic/"
-  ]
- ],
- "2026-11-28-dillan-oliphant-live-in-cape-town-at-protea-hotel-": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/401628-dillan-oliphant-live-in-cape-town-at-protea-hotel-fire-ice-28-29-november-2026/"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/401628-dillan-oliphant-live-in-cape-town-at-protea-hotel-fire-ice-28-29-november-2026/#tickets"
-  ]
- ],
- "2026-11-29-so-rnb-199x": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/404733-so-rnb-199x/"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/404733-so-rnb-199x/#tickets"
-  ]
- ],
  "2026-11-29-surreal-bass": [
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/#tickets"
   ],
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/#tickets"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/"
+  ]
+ ],
+ "2026-12-05-lele-friends": [
+  [
+   "sold out",
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408924-lele-friends/"
+  ],
+  [
+   "sold out",
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408924-lele-friends/#tickets"
   ]
  ],
  "2026-12-06-the-morning-after-band-heroes-live": [
   [
    "cancelled",
    "page text: 'This event has been cancelled' @ https://itickets.co.za/events/487171"
+  ]
+ ],
+ "2026-12-06-carols-cberg-2026": [
+  [
+   "sold out",
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/404502-carols-cberg-2026/"
   ]
  ],
  "2026-12-12-nedbank-sportsa-run-century-city-10-km": [
@@ -135,6 +81,16 @@
   [
    "cancelled",
    "schema eventStatus @ https://www.quicket.co.za/events/405896-dinner-for-one-a-christmas-performance-at-the-cape-town-club/"
+  ]
+ ],
+ "2026-12-16-wwg-summer-festival": [
+  [
+   "cancelled",
+   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/#tickets"
+  ],
+  [
+   "cancelled",
+   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/"
   ]
  ],
  "2026-12-16-that-70-s-band-greatest-hits": [
