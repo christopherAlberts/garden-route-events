@@ -224,8 +224,9 @@ HOPE_VEN=dict(town="George",venue="Hope Church (Hope Family)",venue_address="Cnr
 add(title="Hope Family Christmas Show",category="community",start_date="2026-12-06",time="",price_from="",ticket_url="https://www.quicket.co.za/events/409338-christmas-show-2026/#tickets",source_url=HOPE,source_name="Hope Family / Hope Church George (official site)",
     alt_sources=["https://www.quicket.co.za/events/409338-christmas-show-2026/"],
     notes="Hope Church George's annual Christmas Show (Sunday). Tickets are now on Quicket. Time not published on the church page or the ticket listing (the Quicket start is date-only).",**HOPE_VEN)
-add(title="Hope Family New Year's Eve Event",category="community",start_date="2026-12-31",time="",price_from="",ticket_url="",source_url=HOPE,source_name="Hope Family / Hope Church George (official site)",
-    notes="New Year's Eve gathering at Hope Church George. Details to be announced on the church's events page.",**HOPE_VEN)
+add(title="Hope Family New Year's Eve Event",category="community",start_date="2026-12-31",time="22:30",price_from="",ticket_url="https://www.quicket.co.za/events/410652-new-years-eve-event-2026/",source_url=HOPE,source_name="Hope Family / Hope Church George (official site)",
+    alt_sources=["https://www.quicket.co.za/events/410652-new-years-eve-event-2026/"],
+    notes="New Year's Eve gathering at Hope Church George. Tickets/registration on Quicket (listed from 22:30 on 31 Dec).",**HOPE_VEN)
 add(title="Hope Youth Summer Camp (Grade 7-12)",category="community",start_date="2027-01-06",end_date="2027-01-09",time="",price_from="",ticket_url="https://www.quicket.co.za/events/401813-summer-camp-2027/#tickets",source_url=HOPE,source_name="Hope Family / Hope Church George (official site)",
     alt_sources=["https://www.quicket.co.za/events/401813-summer-camp-2027/"],
     notes="Summer camp for high-school youth (Grade 7-12) run by Hope Family George. Tickets are now on Quicket. The listing is at Nelson Mandela University (George Campus).",**HOPE_VEN)
@@ -2107,11 +2108,11 @@ add(title="Groot Brakrivier Waterfront 5 km Fun Run/Walk",category="funrun",star
 # Hand-checked on Entry Ninja and Quicket the same day. Nothing invented.
 
 add(title="Eden Triathlon League 2026/27 Event #2 (Super Sprint / Sprint / Standard)",category="funrun",
-    start_date="2026-12-06",time="07:00",town="Groot Brak",venue="Great Brak River triathlon venue",
-    venue_address="Great Brak River",price_from="R60",
+    start_date="2026-12-06",time="07:00",town="Groot Brak",venue="Groot Brak River Waterfront",
+    venue_address="1 Station Road, Great Brak River",price_from="R60",alt_sources=["https://visitmosselbay.co.za/event/eden-triathlon/"],
     ticket_url="https://www.entryninja.com/events/84768",
     source_url="https://www.entryninja.com/events/84768",source_name="Entry Ninja",
-    notes="Eden Triathlon Federation league event. Super Sprint (400 m swim, 10 km cycle, 2.5 km run), Sprint (750 m, 20 km, 5 km) and Standard (1.5 km, 40 km, 10 km), plus AquaBike and team options. Start 07:00.",
+    notes="Eden Triathlon Federation league event. Super Sprint (400 m swim, 10 km cycle, 2.5 km run), Sprint (750 m, 20 km, 5 km) and Standard (1.5 km, 40 km, 10 km), plus AquaBike and team options. Start 07:00. Visit Mossel Bay (Nov 2026): the event has moved to the Groot Brak River Waterfront.",
     lat=-34.054045842536,lng=22.219423958722,geo_source="event page")
 
 add(title="7Passes MTB 2027 (76 km & 38 km)",category="funrun",start_date="2027-01-03",time="07:30",
@@ -2482,3 +2483,142 @@ add(title="Asado de Navidad – Christmas Lunch at The BOMA, Hangklip Hotel",cat
     source_url="https://www.quicket.co.za/events/409895-christmas-lunch-boma-asado-de-navidad/",source_name="Quicket",
     notes="Christmas Day lunch feast cooked on fire at the Hangklip Hotel's BOMA.")
 add(title="Festive Opener (DJ Raywill & DJ Beekay)",category="community",start_date="2026-11-26",time="19:00-23:30",town="Groot Brak",venue="Friemersheim Community Hall",venue_address="Friemersheim, Great Brak River",price_from="",ticket_url="",source_url="https://visitmosselbay.co.za/event/festive-opener/",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[],notes="Community DJ night by Brothers On Deck Entertainment with DJ Raywill and DJ Beekay.")
+
+# ---------------- Weekly refresh 30 Nov 2026 ----------------
+# Hand-checked on the source URL the same day (30 Nov 2026). Nothing invented; conflicts are noted.
+_VK="https://www.visitknysna.co.za/whats-on/events/"
+_VG="https://visitgeorge.co.za/event/"
+_KDD="https://www.n2rs.com/knysna/knysna-diary-december.html"
+_EN="https://www.entryninja.com/events/"
+# --- Mossel Bay / Hartenbos / Groot Brak (Visit Mossel Bay calendar) ---
+add(title="Liggie Fees – Christmas carols & festive lights switch-on (Harry Giddey Park)",category="community",start_date="2026-12-11",time="Stalls from 17:00, festivities from 18:00",
+    town="Mossel Bay",venue="Harry Giddey Park",venue_address="Montagu Street, Mossel Bay",price_from="",
+    source_url=MB+"liggie-fees-in-harry-giddy-park/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Mossel Bay's annual Christmas carols evening and switching-on of the municipal festive lights. Food and other stalls from 17:00, festivities from 18:00; bring a blanket and pillows to sit on.")
+_occ=["2026-12-04","2026-12-05","2026-12-11","2026-12-12","2026-12-19"]
+add(title="Made in The Bay Makers Market (Market Cafe)",category="market",start_date=_occ[0],end_date=_occ[-1],occurrences=_occ,
+    recurrence="Fridays 16:00-21:00 and Saturdays 09:00-14:00 (4/5, 11/12 and 19 Dec)",time="",town="Mossel Bay",venue="Market Cafe",venue_address="8 Market Street, Mossel Bay",
+    price_from="",source_url=MB+"made-in-the-bay-makers-market/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="100% handmade goods by Mossel Bay makers (no drop-shipping, imports or AI art). Dates and times as listed on the Visit Mossel Bay calendar.")
+add(title="Topper Championship Final 2026 (Santos Beach)",category="sport",start_date="2026-12-05",time="10:00-14:00",town="Mossel Bay",
+    venue="Santos Beach",venue_address="Santos Road, Mossel Bay",price_from="",source_url=MB+"topper-championship-final-2026/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Topper championship final at Santos Beach. The listing gives no further details.")
+add(title="Art, Wine & Inspiration in Dana Bay (Lifestyle & Art Gallery exhibition)",category="arts",start_date="2026-12-11",end_date="2026-12-19",time="10:00-16:00",
+    town="Mossel Bay",venue="Lifestyle & Art Gallery, Dana Bay",venue_address="Dana Bay, Mossel Bay",price_from="Free entry",
+    source_url=MB+"art-wine-inspiration-in-dana-bay/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Multi-artist exhibition with an art & wine experience, a behind-the-scenes look at some of the Masters, a community art project, a painting to win and Christmas gift shopping. Free entry, registration required. Not listed on 15 Dec.")
+add(title="Lights and Lanterns (Long Street, Great Brak River)",category="community",start_date="2026-12-20",time="18:00-21:00",town="Groot Brak",
+    venue="Long Street",venue_address="39 Long Street, Great Brak River",price_from="",source_url=MB+"lights-and-lanterns-2/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="An evening of candles, lanterns and community along Long Street. Bring a picnic and a blanket.")
+add(title="GB Night Ride (night MTB ride & 5 km walk)",category="funrun",start_date="2026-12-26",time="19:30-21:00",town="Groot Brak",
+    venue="Great Brak River",price_from="",source_url=MB+"gb-night-ride/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="New holiday event: a mountain-bike ride under the stars plus a relaxed 5 km stride/walk for all fitness levels.")
+# --- George / Wilderness / Victoria Bay ---
+add(title="Fill Up Thembalethu – 2nd Annual George Musical Festival",category="festival",start_date="2026-12-06",time="10:00-23:00",town="George",
+    venue="Thembalethu Stadium",venue_address="Thembalethu, George",price_from="R150",
+    ticket_url="https://computicket.com/event/2nd-annual-george-musical-festival-fill-up-thembalethu/d8a4f500-68ce-4dcd-80fa-c0d78e2cbba4",
+    source_url="https://computicket.com/event/2nd-annual-george-musical-festival-fill-up-thembalethu/d8a4f500-68ce-4dcd-80fa-c0d78e2cbba4",source_name="Computicket",
+    alt_sources=["https://www.toodoo.co.za/2nd-annual-george-musical-festival-fill-up-thembalethu/",_VG+"gmf-presents-fill-up-thembalethu-stadium-2nd-annual-edition/",_KDD],
+    notes="Day-long live music festival with leading South African artists. No under-18s. Computicket and toodoo list Sunday 6 December 2026 (10:00-23:00); Visit George and the Knysna Diary list 12 December, so check before you go.")
+add(title="SCAVA – The Art of Christmas (art & makers' market)",category="market",start_date="2026-12-12",end_date="2026-12-16",time="",town="George",
+    venue="George Museum",venue_address="Courtenay Street, George",price_from="",source_url=_VG+"scava-the-art-of-christmas/",source_name="Visit George (official tourism site)",
+    notes="Festive art and makers' market by the South Cape Association for Visual Arts (SCAVA), part of the George Festival: original art, handcrafted products and gifts.")
+add(title="Visual Expressions 2026 – SCAVA annual art competition exhibition",category="arts",start_date="2026-11-13",end_date="2027-01-21",time="",town="George",
+    venue="Sayers Auditorium, George Museum",venue_address="Courtenay Street, George",price_from="",source_url=_VG+"visual-expressions-2026/",source_name="Visit George (official tourism site)",
+    notes="Curated exhibition of works entered in SCAVA's annual Visual Expressions art competition.")
+add(title="Long Table – an ultimate cultural experience (George Festival)",category="arts",start_date="2026-12-15",time="09:00-15:00",town="George",
+    venue="George Museum",venue_address="Courtenay Street, George",price_from="",source_url=_VG+"long-table-an-ultimate-cultural-experience/",source_name="Visit George (official tourism site)",
+    notes="Cultural gathering hosted by George Library at the George Museum as part of the George Arts & Sports Festival: local stories, heritage, live music and spoken word, with light refreshments.")
+add(title="Kiddies Fun Zone (George Festival)",category="community",start_date="2026-12-15",time="09:00-15:00",town="George",
+    venue="George Library",venue_address="George",price_from="",source_url=_VG+"kiddies-fun-zone/",source_name="Visit George (official tourism site)",
+    notes="Activities, games and entertainment for children during the George Festival.")
+add(title="Home of Golf Sundowner Challenge (George Festival)",category="sport",start_date="2026-12-13",end_date="2026-12-15",time="",town="George",
+    venue="Kingswood Golf Estate, George Golf Club and Oubaai Golf Estate",price_from="",source_url=_VG+"home-of-golf-sundowner-challenge/",source_name="Visit George (official tourism site)",
+    notes="Three-day fourball golf challenge at three George courses, hosted by Home of Golf Africa as part of the George Festival. Book online.")
+add(title="Eden Disc Golf Championship (1st)",category="sport",start_date="2026-12-06",time="",town="George",venue="Rooirivierrif Golf Club",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="PDGA-sanctioned 2 x 18-hole rounds; winners become the Eden Disc Golf champions in their divisions. New players welcome in the Novice division.")
+add(title="Vicbay to Leentjiesklip guided hike (8 km)",category="nature",start_date="2026-12-10",time="09:00",town="Wilderness",
+    venue="Victoria Bay parking area",venue_address="Victoria Bay",price_from="R100",ticket_url=_EN+"84922",source_url=_EN+"84922",source_name="Entry Ninja",
+    notes="Guided 8 km hike (271 m elevation) by Venture Butik along the railway line from Victoria Bay through two tunnels, across the Kaaimans River mouth at low tide, past Kaaimans Grotto to Leentjiesklip and the old Wilderness station, then back.",
+    lat=-34.0020553,lng=22.5500527,geo_source="event page")
+add(title="Crown Berry Colour Ride (5 km bike colour dash)",category="sport",start_date="2027-01-02",time="",town="George",
+    venue="The Cornerstone Lifestyle Centre",venue_address="George",price_from="R75",ticket_url=_EN+"84911",source_url=_EN+"84911",source_name="Entry Ninja",
+    notes="Crank To Crown Events: 5 km bike colour dash through Redberry Farm with five colour stations (age 12+). Entry Ninja shows two different start times (09:00 and 17:00), so check the time before you go.",
+    lat=-33.9553659,lng=22.3952026,geo_source="event page")
+add(title="Carols by Candlelight at Redberry Farm",category="concert",start_date="2026-12-22",time="18:00 picnic, 19:00 carols",town="George",
+    venue="Redberry Farm",venue_address="Redberry Farm, George",price_from="R35 (children R25)",source_url="https://www.redberryfarm.co.za/whats-on/",source_name="Redberry Farm (What's On)",
+    notes="Bring your own candle, picnic and blanket/chair. Guest artist Michael Lindt & Band; hosted by The Good News Bible Church and Christ Church George. Proceeds to Options Care Centre. Ticket sales open 1 December 2026. No dogs.")
+add(title="Incognito – a one-woman show with Anita Overcomer",category="arts",start_date="2027-02-12",time="19:00",town="George",
+    venue="George Arts Theatre",venue_address="125 York Street, George",price_from="R200",source_url="https://www.toodoo.co.za/incognito-anita-overcomer-george-2027/",source_name="toodoo.co.za",
+    notes="Anita Overcomer plays ten characters in a comic-dramatic one-woman show about false identities and the roles people play. Bookings via Webtickets.")
+# --- Knysna / Sedgefield / Goukamma ---
+add(title="Oakhill Christmas Market",category="market",start_date="2026-12-06",time="10:00-15:00",town="Knysna",venue="The Boatshed, Thesen Harbour Town",venue_address="Thesen Island, Knysna",
+    price_from="",source_url=_VK+"oakhill-christmas-market/",source_name="Visit Knysna (official tourism site)",alt_sources=[_KDD],
+    notes="Annual Oakhill School community Christmas market under the trees: local stalls (decor, wreaths, art, clothing, gifts), food and drinks, live music from local talent and Oakhill musicians, kids' activities and a festive hamper raffle.")
+add(title="The Gift Fair – Knysna",category="market",start_date="2026-12-11",end_date="2026-12-20",time="Weekdays 09:00-17:00; weekends & public holidays 09:00-14:00",town="Knysna",
+    venue="1 Waenhout Avenue",venue_address="1 Waenhout Avenue, Knysna",price_from="Free entry",source_url=_VK+"the-gift-fair-knysna/",source_name="Visit Knysna (official tourism site)",
+    notes="Curated Christmas gift market with small businesses from across the Western Cape, kids' and family craft activities, the Bread School, a coffee bar and treats.")
+add(title="TRU Art Gathering (TAG): Exhibition & Christmas Festival",category="arts",start_date="2026-12-04",end_date="2026-12-13",time="Daily 09:00-16:00, some evenings",town="Knysna",
+    venue="Knysna Art House & TRU Art Gathering",venue_address="4 Circular Drive, Paradise, Knysna",price_from="",source_url=_VK+"tru-art-gathering-exhibition-christmas-festival/",source_name="Visit Knysna (official tourism site)",
+    notes="Week-long Christmas festival and art exhibition with local art, Christmas gifts and creative workshops; tickets sold for individual evening events.")
+add(title="Xmas Carols @ TAG with Christiaan Snyman",category="concert",start_date="2026-12-06",time="Arrive 18:00, carols 19:00",town="Knysna",
+    venue="TAG – TRU Art Gathering",venue_address="7 Circular Drive, Paradise, Knysna",price_from="R250 (under 12 free)",source_url="https://allevents.in/knysna/xmas-carols-tag/200031106874624",source_name="AllEvents (TAG Tru Art Gathering listing)",
+    notes="Intimate evening of Christmas carols with bass-baritone Christiaan Snyman, with wine, platters and the Christmas art exhibition. Limited to 50 guests; bookings essential.")
+add(title="Christmas Carols by Candlelight (Knysna Baptist Church)",category="concert",start_date="2026-12-18",time="19:00",town="Knysna",
+    venue="Knysna Baptist Church",venue_address="5 Kamdebo Street, Upper Old Place, Knysna",price_from="",source_url="https://stayhappening.com/e/christmas-carols-by-candelight-E2IT03YJ93K",source_name="StayHappening (Knysna Baptist Church listing)",
+    notes="Outdoor carols by candlelight. Bring a camping chair and blanket.")
+add(title="Christmas Pop-Up (Knysna Angling & Diving Club)",category="market",start_date="2026-12-16",time="09:00-14:00",town="Knysna",
+    venue="Knysna Angling & Diving Club",venue_address="Remembrance Drive, Knysna",price_from="",source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Christmas gifts, local creations and festive treats, with food and a bar open to all.")
+add(title="Christmas Market at Art on Queen (late-night shopping)",category="market",start_date="2026-12-22",time="15:00-20:00",town="Knysna",
+    venue="Art on Queen",venue_address="Queen Street, Knysna",price_from="",source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Festive evening of late-night Christmas gift shopping. Bring your own drinks.")
+add(title="Simola Night Trail Run (6 km & 12 km)",category="funrun",start_date="2026-12-22",time="19:00 (registration 18:00-18:50)",town="Knysna",
+    venue="Simola Hotel, Country Club & Spa",venue_address="1 Old Cape Road, Knysna",price_from="R120 (kids under 10 & pensioners R80)",
+    ticket_url="https://www.wannado.co.za/simola-night-trail-run",source_url="https://www.wannado.co.za/simola-night-trail-run",source_name="WannaDo Events (official site)",
+    alt_sources=["https://stayhappening.com/e/simola-twilight-trail-run-E2IT03I6OC0",_KDD],
+    notes="Evening trail run on marked Simola estate trails, 6 km or 12 km. Bring a headlamp or torch. Late entries on the night.")
+_BJ="Dutch pianist and vocalist Alexander Broussard's Billy Joel tribute show."
+add(title="The Billy Joel Experience at Simola (23 Dec)",category="concert",start_date="2026-12-23",time="",town="Knysna",venue="Simola Hotel, Country Club & Spa",venue_address="1 Old Cape Road, Knysna",
+    price_from="",source_url=_KDD,source_name="Knysna Diary (n2rs.com)",notes=_BJ+" The diary lists Simola shows on 23 and 26 December.")
+add(title="The Billy Joel Experience at Simola (26 Dec)",category="concert",start_date="2026-12-26",time="",town="Knysna",venue="Simola Hotel, Country Club & Spa",venue_address="1 Old Cape Road, Knysna",
+    price_from="",source_url=_KDD,source_name="Knysna Diary (n2rs.com)",notes=_BJ+" The diary lists Simola shows on 23 and 26 December.")
+add(title="Let It Flow at the River (Blackwaters River Lodge)",category="festival",start_date="2026-12-29",time="10:00-18:00",town="Knysna",
+    venue="Blackwaters River Lodge",venue_address="Goukamma, N2 between Knysna and Sedgefield",price_from="R235",ticket_url="https://tkkt.co.za/e/let-it-flow-at-the-river",
+    source_url=_VK+"flow-at-the-river/",source_name="Visit Knysna (official tourism site)",alt_sources=["https://tkkt.co.za/e/let-it-flow-at-the-river",_KDD],
+    notes="Riverside festival of food, wine (ESC Wines tasting), gin and craft beer, live music, lifestyle shopping and activities for all ages. Flow, Teen Flow and Mini Flow tickets on TKKT.")
+add(title="NYE – Juicy in the Jungle (Rafiki's Garden)",category="concert",start_date="2026-12-31",time="18:00 till late",town="Knysna",
+    venue="Rafiki's Garden",venue_address="9 Spring Street, Knysna",price_from="R200 online (R250 at the door)",source_url="https://stayhappening.com/e/nye-juicy-in-the-jungle-E2IT03UVVXR",source_name="StayHappening (Rafiki's Garden listing)",
+    notes="Tropical-themed New Year's Eve party by Bloms Entertainment; DJ line-up to be announced. Entry includes BYOB corkage.")
+# --- Plettenberg Bay / Nature's Valley ---
+add(title="WLDR Beer Mile 2026",category="sport",start_date="2026-12-10",time="17:45",town="Plettenberg Bay",venue="The WLDR Beer Mile (The Trail Shop)",venue_address="Green Point Avenue, Plettenberg Bay",
+    price_from="R180",ticket_url="https://wldr.howler.co.za/beermile2026",source_url="https://wldr.howler.co.za/beermile2026",source_name="Howler",
+    notes="Beer mile: down a beer and run 400 m, four times. 18+ only. Parking at The Trail Shop or across the road.")
+add(title="Plett Street Mile (2nd)",category="funrun",start_date="2026-12-20",time="",town="Plettenberg Bay",venue="Robberg 1 Beach to Central Beach",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Timed street mile from one beach to another, under ASWD/ASA rules, for all ages from U9 to over-60s.")
+add(title="Fun in the Sun Beach Volleyball Showdown (Stanley Island)",category="sport",start_date="2026-12-20",time="",town="Plettenberg Bay",venue="Stanley Island",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Beach volleyball tournament with timed rounds and eliminations, prizes for the top three teams and best dressed, plus cocktails and DJs.")
+add(title="Nature's Valley Christmas Market (5th)",category="market",start_date="2026-12-21",time="09:00-15:00",town="Nature's Valley",venue="Phyl Martin Park",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Local artisan vendors, organic fruit and veg, breads, rusks, oils and jams, jewellery, clothing, art, toys and food stalls.")
+add(title="Float Day (8th) – Stanley Island",category="festival",start_date="2026-12-31",time="",town="Plettenberg Bay",venue="Stanley Island",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Float down to the beach bar on anything that floats: prizes for the most outrageous flotation device and the three fastest floaters, with live music and DJs all day.")
+# --- Oudtshoorn ---
+add(title="Classic Klein Karoo Christmas Concert",category="concert",start_date="2026-12-05",time="",town="Oudtshoorn",venue="Celebratio",price_from="",
+    source_url=_KDD,source_name="Knysna Diary (n2rs.com)",
+    notes="Tenors Jannie Moolman and Louis Loock and soprano Lynelle Kenned with a classical orchestra conducted by Paul Loeb van Zuilenburg: Christmas carols, classical hits and sing-alongs.")
+# --- Wider coast ---
+add(title="Cruiser Country Meats New Year Run (14 km & 7 km trail)",category="funrun",start_date="2027-01-02",time="07:00",town="Kleinmond",
+    venue="Honingklip Farm",venue_address="Botrivier Road, Kleinmond",price_from="R250",ticket_url=_EN+"84915",source_url=_EN+"84915",source_name="Entry Ninja",
+    notes="New Year trail run on Honingklip Farm: Long (14 km) and Short (7 km).",lat=-34.2881409,lng=19.1513693,geo_source="event page")
+
+# ---- 2026-11-30 sweep (Visit Knysna / Visit Mossel Bay tourism calendars) ----
+add(title="Late Night Shopping at The Queens Court",category="market",start_date="2026-12-15",time="15:00-20:00",town="Knysna",venue="Art on Queen",price_from="",ticket_url="",source_url="https://www.visitknysna.co.za/whats-on/events/late-night-shopping-at-the-queens-court/",source_name="Visit Knysna",alt_sources=[],notes="Festive late-night shopping evening at The Queen, Knysna. Bring your own drinks.")
+add(title="The Gift Fair – Knysna",category="market",start_date="2026-12-11",end_date="2026-12-20",time="Weekdays 09:00-17:00; weekends & public holidays 09:00-14:00",town="Knysna",venue="1 Waenhout Avenue",venue_address="1 Waenhout Avenue, Knysna",price_from="Free entry",ticket_url="",source_url="https://www.visitknysna.co.za/whats-on/events/the-gift-fair-knysna/",source_name="Visit Knysna",alt_sources=[],notes="Curated Christmas gift market with small Western Cape businesses, kids' craft activities, Bread School and coffee bar.")
+add(title="Simola Twilight Trail Run (6 km & 12 km)",category="funrun",start_date="2026-12-22",time="Registration 18:00, start 19:00",town="Knysna",venue="Simola Hotel, Country Club & Spa",price_from="R80",ticket_url="https://www.wannado.co.za/simola-night-trail-run",source_url="https://www.visitknysna.co.za/whats-on/events/simola-twilight-trail-run/",source_name="Visit Knysna",alt_sources=[],notes="Evening trail run on the Simola estate, 6 km or 12 km; adults R120, kids and pensioners R80. Bring a headlamp.")
+add(title="Christmas Pop-Up Market",category="market",start_date="2026-12-16",time="09:00-14:00",town="Knysna",venue="Knysna Angling and Diving Club",price_from="",ticket_url="",source_url="https://www.visitknysna.co.za/whats-on/events/christmas-pop-up-market/",source_name="Visit Knysna",alt_sources=[],notes="Waterside Christmas pop-up market by Event Co. Studio, with food and a bar open to all.")
+add(title="Topper Championship Final 2026",category="sport",start_date="2026-12-05",time="10:00-14:00",town="Mossel Bay",venue="Santos Beach",price_from="",ticket_url="",source_url="https://visitmosselbay.co.za/event/topper-championship-final-2026/",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[],notes="Topper dinghy championship final hosted by Mossel Bay Sailing Club.")

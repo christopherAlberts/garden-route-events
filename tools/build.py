@@ -58,15 +58,39 @@ GRQ={ # id: category  (hand-reviewed Garden Route Quicket listings)
 "409420":"concert","409290":"concert","408917":"concert","408553":"concert","409100":"concert","408438":"concert",
 "407158":"community","406908":"concert","409102":"concert","408240":"arts","378534":"concert",
 # 23 Nov 2026 refresh
-"409610":"concert","409468":"concert","409476":"concert","409544":"concert","409679":"concert","409500":"nature"}
+"409610":"concert","409468":"concert","409476":"concert","409544":"concert","409679":"concert","409500":"nature",
+# 30 Nov 2026 refresh
+"409739":"film","409740":"film","409742":"film","409778":"film","409781":"film","409784":"film","409786":"film","409790":"film",
+"410582":"concert","410593":"concert","410242":"concert","409904":"concert","410239":"concert","400167":"concert","409935":"concert","410608":"concert",
+"410712":"quiz","410477":"quiz","409863":"festive"}
 QNOTES={"396731":"Book/stories festival (Grootbrak Boekeblaf).","392725":"Birding festival (not music).","395253":"Forest Edge Schools musical production.","387081":"Afrikaans music festival on the farm.","397935":"Boutique jazz festival: day & night jazz club shows.","399044":"Oktoberfest beer festival with music.","393493":"Colour festival with music.","407705":"Christmas Day lunch buffet, 15:00 seating, at The Stage Coach at Santos Express.","408302":"Car show and outdoor music event.","407158":"Knysna Rotary fundraising float at the Green Hole, Leisure Island.","406588":"Christmas concert by LEFT SLEEVE at George Arts Theatre.","409292":"Live opera with dinner at Cafe Civara (40 seats).","408438":"New Year's Eve party at The Quarter Club.","407704":"Storytelling evening at In Toto Retreat.",
-"409610":"Evening concert under the stars at Featherbed Nature Reserve on Knysna's Eastern Head.","409468":"Christmas music evening with Jannie Moolman and Petronel Baard at Rijke, Jongensfontein. The Quicket ticket date is 22 Dec 18:30, but the event description says Sunday 20 December 2026; check before you go.","409476":"70s vs 80s tribute show with James Marais and Monique Cassels at Rijke, Jongensfontein.","409544":"Armand Steenkamp live at Rijke, Jongensfontein.","409679":"Watershed (Beating Hearts tour) New Year's Eve concert in The Garden at Scarab Village, Sedgefield.","409500":"Pick-your-own flower sessions at Koesterbos flower farm, George, on set dates from 20 Dec 2026 to 10 Jan 2027 (book a slot)."}
+"409610":"Evening concert under the stars at Featherbed Nature Reserve on Knysna's Eastern Head.","409468":"Christmas music evening with Jannie Moolman and Petronel Baard at Rijke, Jongensfontein. The Quicket ticket date is 22 Dec 18:30, but the event description says Sunday 20 December 2026; check before you go.","409476":"70s vs 80s tribute show with James Marais and Monique Cassels at Rijke, Jongensfontein.","409544":"Armand Steenkamp live at Rijke, Jongensfontein.","409679":"Watershed (Beating Hearts tour) New Year's Eve concert in The Garden at Scarab Village, Sedgefield.","409500":"Pick-your-own flower sessions at Koesterbos flower farm, George, on set dates from 20 Dec 2026 to 10 Jan 2027 (book a slot).",
+"409739":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409740":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409742":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409778":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409781":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409784":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409786":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"409790":"Movies at the Beach: outdoor screening on Hobie Beach, Plettenberg Bay (Open Plan Pictures).",
+"410582":"Poets, Wine and Song: Mel Botes featuring Simon Orange at Sky Villa Boutique Hotel, Plettenberg Bay.",
+"410593":"Song of Songs: Christmas Eve evening with Mel Botes featuring Simon Orange at Sky Villa Boutique Hotel, Plettenberg Bay.",
+"410242":"Georgetown (roots & folk) live at Bramon Wine Estate, Plettenberg Bay.",
+"409904":"MIDSUMMER summer party at The Quarter Club, Plettenberg Bay (20:00-02:00) with Tanya Vee, Newire and Kix.",
+"410239":"Joseph Clark performs the music of Queen in the Fancourt Ballroom, George. Tickets from R450.",
+"400167":"Prime Circle live in the Fancourt Ballroom, George. Tickets from R450.",
+"409935":"New Year's Eve langarm dance (Oujaarsaand Langarm Opskop) with Pieter Mohr at Rijke Distillery, Jongensfontein. Tickets R100.",
+"410608":"Johan Liebenberg's Neil Diamond tribute at Rijke Distillery, Jongensfontein.",
+"410712":"Musiekpret: interactive musical game show evening at Fairy Knowe Hotel, Wilderness (18:30-21:00).",
+"410477":"Musiekpret: interactive musical game show evening at Seeplaas, Great Brak River (18:30-21:00); Seeplaas opens specially for the evening.",
+"409863":"Christmas Day lunch buffet, 12:00 seating, at The Stage Coach at Santos Express (R350/kg; R100 deposit)."}
 Q_SKIP={"397388","398481","409709","409440"}  # 409709: no details, falsely merged with City Hall concert; 409440: Elgin (outside scope)
 FUNQ={ # hand-reviewed community fun runs / charity walks on Quicket (id: note)
 "361367":"4.5 km community walk for breast cancer awareness.","400477":"Charity forest cycle & walk for I Love Boobies.","400264":"Charity walk for CANSA.",
 "395180":"Charity run on World Homeless Day.","394744":"Charity walk.","399994":"Spring fun run at a wine farm.","398041":"Hospice charity fun run.",
 "398261":"5 km birthday charity walk on the Sea Point Promenade.","396776":"Sunset fundraiser walk.","390242":"School fun run.","383490":"Community walk.",
-"401426":"Colour fun walk.","384905":"Costumed Halloween zombie walk through the city.","391873":"Charity fun run."}
+"401426":"Colour fun walk.","384905":"Costumed Halloween zombie walk through the city.","391873":"Charity fun run.",
+"410451":"Buffelsbaai Fun Run (3, 5 or 8 km) from the Buffelsbaai Duinesaal, 58 Sand St, part of the annual Buffelsbaai-fees. Registration 06:30, start 07:00; R80 incl. breakfast bun."}
 QFORCE_TOWN={"408429":"Wilderness","408544":"Hoekwil"}
 QTOWN={"Simola Golf and Country Estate":"Knysna","Stilbaai":"Still Bay","Stillbay":"Still Bay","Still Bay":"Still Bay","Stormsrivier":"Storms River","Keurboomstrand":"Plettenberg Bay","Brenton-on-Sea":"Knysna","Groot-Brakrivier":"Groot Brak","Great Brak River":"Groot Brak","Groot-Jongensfontein":"Still Bay","Riversdale":"Riversdale","Saint Francis Bay":"St Francis Bay","St Francis Bay":"St Francis Bay","Sandbaai":"Hermanus","Onrus":"Hermanus"}
 def qtime(ts): return datetime.datetime.fromtimestamp(ts,TZ)

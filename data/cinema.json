@@ -1,8 +1,8 @@
 {
  "source": "https://www.sterkinekor.com",
  "source_note": "Ster-Kinekor website (sterkinekor.com), Garden Route Mall programme",
- "fetched_at": "2026-11-23 08:22",
- "fetched_date": "2026-11-23",
+ "fetched_at": "2026-11-30 08:22",
+ "fetched_date": "2026-11-30",
  "cinema": {
   "name": "Ster-Kinekor Garden Route Mall",
   "town": "George",
@@ -12,6 +12,34 @@
   "location_id": 26
  },
  "now_showing": [
+  {
+   "id": 783,
+   "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/andre-rieus-2026-christmas-concert-let-it-snow/783",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/poster/bfb99f77-239a-4c12-9757-c09e86b32d90.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-05",
+   "date_label": "",
+   "age_rating": "Parental guidance for 10 - 12",
+   "age": 12,
+   "runtime": "2h 45m",
+   "genres": [
+    "concert"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/DyKUSEnQapc",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/backdrop/a96f2b78-11f9-4842-8aab-98973c64ac57.jpeg?optimizer=image&width=1200",
+   "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n\nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n\nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
+   "director": "",
+   "cast": [],
+   "language": "English",
+   "country": "",
+   "imdb_id": "",
+   "tmdb_id": "",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
   {
    "id": 834,
    "title": "Cape Route Rally: Deserts and Diamonds",
@@ -75,42 +103,6 @@
    "country": "United Kingdom, United States",
    "imdb_id": "tt2321555",
    "tmdb_id": "1117898",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 750,
-   "title": "Clayface",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/clayface/750",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/clayface-750/poster/a7da1f43-a3d7-49b8-9a25-2ad633e6ee9d.jpeg?optimizer=image&width=342",
-   "release_date": "2026-10-23",
-   "date_label": "",
-   "age_rating": "No Under 16's - L V PPS",
-   "age": 16,
-   "runtime": "1h 48m",
-   "genres": [
-    "horror"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/HPKdMrt1qA0",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/clayface-750/backdrop/221ad58d-9c06-44e4-a718-76ec8cfb0aa4.jpeg?optimizer=image&width=1200",
-   "synopsis": "A Hollywood horror tale centering on a B-movie actor who injects himself with a substance to keep himself relevant, only to find out that he can reshape his face and form, becoming a walking piece of clay.",
-   "director": "",
-   "cast": [
-    "Max Minghella",
-    "David Dencik",
-    "Eddie Marsan",
-    "Naomi Ackie",
-    "Jessica Grundle",
-    "Wil Coban",
-    "Tom Rhys Harries"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt34890576",
-   "tmdb_id": "1400940",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -183,95 +175,42 @@
    ]
   },
   {
-   "id": 702,
-   "title": "Forgotten Island",
+   "id": 796,
+   "title": "Focker-In-Law",
    "section": "now",
-   "url": "https://www.sterkinekor.com/f/forgotten-island/702",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/forgotten-island-702/poster/a723d4fe-37bc-497a-b47f-af340c5ae333.jpeg?optimizer=image&width=342",
-   "release_date": "2026-09-25",
-   "date_label": "",
-   "age_rating": "Parental guidance - H V",
-   "age": 8,
-   "runtime": "1h 49m",
-   "genres": [
-    "animation"
-   ],
-   "bookable": true,
-   "trailer": "https://www.youtube.com/watch?v=sd_GNoYxgEA",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/forgotten-island-702/backdrop/17f66340-9b2b-470f-9303-e232f4d004b9.jpeg?optimizer=image&width=1200",
-   "synopsis": "Jo and Raissa find themselves stranded on the fantastic world of the forgotten island of Nakali. They find that their only way home might come at the expense of a lifetime of memories and emotions.",
-   "director": "",
-   "cast": [
-    "Jenny Slate",
-    "Manny Jacinto",
-    "Dave Franco",
-    "Lea Salonga",
-    "H.E.R.",
-    "Liza Soberano"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt36583977",
-   "tmdb_id": "1465063",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ],
-   "ratings_source": "OMDb (IMDb rating, Rotten Tomatoes), 2026-10-09 16:42",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "value": "7.7"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "value": "95%"
-    }
-   ]
-  },
-  {
-   "id": 758,
-   "title": "Godzilla Minus Zero",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/godzilla-minus-zero/758",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/godzilla-minus-zero-758/poster/66946f22-bd46-4b73-b702-b7a7b339d7cd.jpeg?optimizer=image&width=342",
-   "release_date": "2026-11-06",
+   "url": "https://www.sterkinekor.com/f/focker-in-law/796",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/focker-in-law-796/poster/62bbb33a-152e-4074-abcf-86dd172c67e4.jpeg?optimizer=image&width=342",
+   "release_date": "2026-11-27",
    "date_label": "",
    "age_rating": "No Under 13's",
    "age": 13,
-   "runtime": "1h 59m",
+   "runtime": "1h 46m",
    "genres": [
-    "sci fi"
+    "comedy"
    ],
    "bookable": true,
-   "trailer": "https://youtu.be/g7sgTJIWW5U",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/godzilla-minus-zero-758/backdrop/27565947-6729-415a-8095-7c61cadde0b5.jpeg?optimizer=image&width=1200",
-   "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant.\n\nJapanese with English subtitles",
-   "director": "Takashi Yamazaki",
+   "trailer": "https://www.youtube.com/watch?v=mPv5-BL06fI",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/focker-in-law-796/backdrop/b7d62bd2-35bd-4321-83ee-12b94c1a8b51.jpg?optimizer=image&width=1200",
+   "synopsis": "Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+   "director": "",
    "cast": [
-    "Munetaka Aoki",
-    "Ryunosuke Kamiki",
-    "Minami Hamabe",
-    "Yuki Yamada",
-    "Hidetaka Yoshioka",
-    "Miou Tanaka",
-    "Sae Nagatani",
-    "Kuranosuke Sasaki",
-    "Sakura Ando",
-    "Min Tanaka"
+    "Ben Stiller",
+    "Owen Wilson",
+    "Skyler Gisondo",
+    "Robert De Niro",
+    "Ariana Grande",
+    "Liza Koshy",
+    "Eduardo Franco",
+    "Blythe Danner",
+    "Teri Polo",
+    "Beanie Feldstein"
    ],
    "language": "English",
-   "country": "Japan",
-   "imdb_id": "tt34384661",
-   "tmdb_id": "1381071",
+   "country": "United States",
+   "imdb_id": "tt34966140",
+   "tmdb_id": "1400336",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
-   ],
-   "ratings_source": "OMDb (IMDb rating, Rotten Tomatoes), 2026-10-09 16:42",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "value": "97%"
-    }
    ]
   },
   {
@@ -318,6 +257,39 @@
    ]
   },
   {
+   "id": 791,
+   "title": "Hexed",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/hexed/791",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/hexed-791/poster/cf546370-c30a-4bfa-b732-dc54484cc283.jpeg?optimizer=image&width=342",
+   "release_date": "2026-11-27",
+   "date_label": "",
+   "age_rating": "Parental guidance",
+   "age": 8,
+   "runtime": "1h 49m",
+   "genres": [
+    "animation"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/GF7Atpu2pHY",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/hexed-791/backdrop/a7e71fdf-9fc9-45b7-9340-c751a237aabd.jpeg?optimizer=image&width=1200",
+   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+   "director": "",
+   "cast": [
+    "Rashida Jones",
+    "Stephen Fry",
+    "Hailee Steinfeld",
+    "Tracey Ullman"
+   ],
+   "language": "English",
+   "country": "United States",
+   "imdb_id": "tt38077943",
+   "tmdb_id": "1538497",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
    "id": 711,
    "title": "Hunger Games, The: Sunrise on the Reaping",
    "section": "now",
@@ -354,100 +326,6 @@
    "tmdb_id": "1300968",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 634,
-   "title": "Spider-Man: Brand New Day",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/spider-man-brand-new-day/634",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/spider-man-brand-new-day-634/poster/bc43628e-1bb6-4af3-ab8c-3a442cb94159.jpeg?optimizer=image&width=342",
-   "release_date": "2026-07-31",
-   "date_label": "",
-   "age_rating": "No Under 13's",
-   "age": 13,
-   "runtime": "2h 21m",
-   "genres": [
-    "superhero"
-   ],
-   "bookable": true,
-   "trailer": "https://www.youtube.com/watch?v=LEjRTHDo0wQ",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/spider-man-brand-new-day-634/backdrop/a7647a50-a082-4672-a137-90274045cd90.jpeg?optimizer=image&width=1200",
-   "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him -- and the pressure of seeing his old friends move on without him -- sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-   "director": "",
-   "cast": [
-    "Rosario Dawson",
-    "Keith David",
-    "Mark Ruffalo",
-    "Tom Holland",
-    "Zendaya",
-    "Jacob Batalon",
-    "Michael Mando",
-    "Jon Bernthal",
-    "Tramell Tillman",
-    "Marvin Jones III"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt22084616",
-   "tmdb_id": "969681",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ],
-   "ratings_source": "OMDb (IMDb rating, Rotten Tomatoes), 2026-10-09 16:42",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "value": "8.0"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "value": "90%"
-    }
-   ]
-  },
-  {
-   "id": 752,
-   "title": "Talent for a Murder, A",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/talent-for-a-murder-a/752",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/talent-for-a-murder-a-752/poster/ab4233dc-17f0-4d40-86ca-a59fe9683b34.jpg?optimizer=image&width=342",
-   "release_date": "2026-11-13",
-   "date_label": "",
-   "age_rating": "No Under 16's - D L V S",
-   "age": 16,
-   "runtime": "1h 45m",
-   "genres": [
-    "drama"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/h5oCPsJGSnY",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/talent-for-a-murder-a-752/backdrop/27d25499-03ce-4ae2-95f5-a9499c8b0703.jpg?optimizer=image&width=1200",
-   "synopsis": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
-   "director": "Anton Corbijn",
-   "cast": [
-    "Alden Ehrenreich",
-    "Helen Mirren",
-    "Olivia Cooke",
-    "Juliet Stevenson",
-    "Nikolai Selikovsky",
-    "Maddalena Vallecchi Williams",
-    "Luca Ferrini",
-    "Norbert Ortner"
-   ],
-   "language": "English",
-   "country": "Australia, Ireland, Italy, Switzerland, United Kingdom, United States",
-   "imdb_id": "tt14129116",
-   "tmdb_id": "1084409",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ],
-   "ratings_source": "OMDb (IMDb rating, Rotten Tomatoes), 2026-10-09 16:42",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "value": "85%"
-    }
    ]
   },
   {
@@ -570,134 +448,6 @@
  ],
  "coming_soon": [
   {
-   "id": 834,
-   "title": "Cape Route Rally: Deserts and Diamonds",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/cape-route-rally-deserts-and-diamonds/834",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/cape-route-rally-deserts-and-diamonds-834/poster/c62fef78-ce9c-4e3b-a4c4-212edddc007a.jpeg?optimizer=image&width=342",
-   "release_date": "2026-11-27",
-   "date_label": "27 Nov",
-   "age_rating": "TBA",
-   "age": null,
-   "runtime": "1h 33m",
-   "genres": [
-    "documentary"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/Z8o_gUi1j4c",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/cape-route-rally-deserts-and-diamonds-834/backdrop/6e511053-4e76-4e22-89f0-07c18a727593.jpeg?optimizer=image&width=1200",
-   "synopsis": "Desert & Diamonds, the first Cape Route Rally special, follows Antony Ashley, Louis Smit, and Jason Richards on an epic 2,000-kilometre expedition across Namibia in search of the perfect dune.\n\nWhat begins as the ultimate off-road adventure quickly becomes a battle against unforgiving terrain, mechanical breakdowns, and a life-changing accident that threatens to derail the mission.\n\nPacked with stunning landscapes, raw emotion, and high-stakes action, Desert & Diamonds is a powerful story of friendship, resilience, and the pursuit of adventure at its absolute limit.\n\nOne mission. One perfect dune. Everything on the line.",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 781,
-   "title": "Do You Remember",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/do-you-remember/781",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/do-you-remember-781/poster/f84ad994-dd96-4a13-9b68-f2e8fd8df867.png?optimizer=image&width=342",
-   "release_date": "2026-11-27",
-   "date_label": "27 Nov",
-   "age_rating": "TBA",
-   "age": null,
-   "runtime": "1h 42m",
-   "genres": [
-    "drama"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/tsGVioxq10c",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/do-you-remember-781/backdrop/dbcabf29-5a9d-4baf-955d-83f0bb3812cf.png?optimizer=image&width=1200",
-   "synopsis": "When tragedy erases the past, can love rewrite the future? A sweeping story of music, faith, healing, and redemption. Sometimes the song that leads you home was written long before you ever knew the words.",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 796,
-   "title": "Focker-In-Law",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/focker-in-law/796",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/focker-in-law-796/poster/c47f346d-f2c4-40cb-8378-71e81944375d.jpeg?optimizer=image&width=342",
-   "release_date": "2026-11-27",
-   "date_label": "27 Nov",
-   "age_rating": "No Under 13's",
-   "age": null,
-   "runtime": "1h 46m",
-   "genres": [
-    "comedy"
-   ],
-   "bookable": false,
-   "trailer": "https://www.youtube.com/watch?v=mPv5-BL06fI",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/focker-in-law-796/backdrop/b7d62bd2-35bd-4321-83ee-12b94c1a8b51.jpg?optimizer=image&width=1200",
-   "synopsis": "Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-   "director": "",
-   "cast": [
-    "Ben Stiller",
-    "Owen Wilson",
-    "Skyler Gisondo",
-    "Robert De Niro",
-    "Ariana Grande",
-    "Liza Koshy",
-    "Eduardo Franco",
-    "Blythe Danner",
-    "Teri Polo",
-    "Beanie Feldstein"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt34966140",
-   "tmdb_id": "1400336",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 791,
-   "title": "Hexed",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/hexed/791",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/hexed-791/poster/cf546370-c30a-4bfa-b732-dc54484cc283.jpeg?optimizer=image&width=342",
-   "release_date": "2026-11-27",
-   "date_label": "27 Nov",
-   "age_rating": "Parental guidance",
-   "age": null,
-   "runtime": "1h 49m",
-   "genres": [
-    "animation"
-   ],
-   "bookable": false,
-   "trailer": "https://youtu.be/GF7Atpu2pHY",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/hexed-791/backdrop/a7e71fdf-9fc9-45b7-9340-c751a237aabd.jpeg?optimizer=image&width=1200",
-   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "director": "",
-   "cast": [
-    "Rashida Jones",
-    "Stephen Fry",
-    "Hailee Steinfeld",
-    "Tracey Ullman"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt38077943",
-   "tmdb_id": "1538497",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
    "id": 820,
    "title": "Above the Below",
    "section": "soon",
@@ -804,9 +554,9 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/poster/c8ed63f7-03c6-431a-97b4-0bddd2e4ea75.jpg?optimizer=image&width=342",
    "release_date": "2026-12-11",
    "date_label": "11 Dec",
-   "age_rating": "",
+   "age_rating": "TBA",
    "age": null,
-   "runtime": "",
+   "runtime": "1h 30m",
    "genres": [
     "musical",
     "comedy",
@@ -829,7 +579,7 @@
     "Colton Ryan",
     "Maulik Pancholy"
    ],
-   "language": "",
+   "language": "English",
    "country": "United States",
    "imdb_id": "tt34718200",
    "tmdb_id": "1391239",
@@ -847,7 +597,7 @@
    "date_label": "11 Dec",
    "age_rating": "TBA",
    "age": null,
-   "runtime": "0h 30m",
+   "runtime": "1h 30m",
    "genres": [
     "drama",
     "thriller"
@@ -1036,9 +786,9 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/poster/d06b9dd6-9947-4f18-8acc-2299c4e995e2.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-25",
    "date_label": "25 Dec",
-   "age_rating": "",
+   "age_rating": "TBA",
    "age": null,
-   "runtime": "",
+   "runtime": "2h 01m",
    "genres": [
     "fantasy",
     "adventure",
@@ -1061,7 +811,7 @@
     "Awkwafina",
     "Lamorne Morris"
    ],
-   "language": "",
+   "language": "English",
    "country": "United States",
    "imdb_id": "tt26735127",
    "tmdb_id": "1260649",
@@ -1104,6 +854,47 @@
    "country": "United States",
    "imdb_id": "tt11995650",
    "tmdb_id": "1286656",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 838,
+   "title": "Beekeeper 2, The",
+   "section": "soon",
+   "url": "https://www.sterkinekor.com/f/beekeeper-2-the/838",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/beekeeper-2-the-838/poster/17d03c7d-1474-4e96-953a-af77b01dbf42.jpg?optimizer=image&width=342",
+   "release_date": "2027-01-15",
+   "date_label": "15 Jan",
+   "age_rating": "TBA",
+   "age": null,
+   "runtime": "1h 30m",
+   "genres": [
+    "action",
+    "crime",
+    "thriller"
+   ],
+   "bookable": false,
+   "trailer": "",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/beekeeper-2-the-838/backdrop/ddf88884-ac99-473e-b043-9009962f7828.jpg?optimizer=image&width=1200",
+   "synopsis": "Now a wanted man, former government assassin Adam Clay continues his vendetta against those who wronged him.",
+   "director": "",
+   "cast": [
+    "Jason Statham",
+    "Jeremy Irons",
+    "Pom Klementieff",
+    "Tom Vaughan",
+    "Erick Hayden",
+    "Yara Shahidi",
+    "Emmy Raver-Lampman",
+    "Bobby Naderi",
+    "Jemma Redgrave",
+    "Adam Copeland"
+   ],
+   "language": "English",
+   "country": "United Kingdom, United States",
+   "imdb_id": "tt35935357",
+   "tmdb_id": "1440769",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
