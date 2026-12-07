@@ -3576,6 +3576,48 @@
   "last_checked": "2026-12-07"
  },
  {
+  "id": "2026-12-09-the-wizard-of-oz-a-pantomime-adventure-the-george-",
+  "title": "The Wizard of Oz – A Pantomime Adventure (The George Society of Arts)",
+  "category": "arts",
+  "status": "scheduled",
+  "status_note": "",
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-19",
+  "time": "19:00",
+  "recurrence": "Wed-Fri 19:00 (9-11 and 16-18 Dec); Sat 19 Dec 10:00 and 14:00",
+  "occurrences": [
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "nye": false,
+  "xmas": false,
+  "town": "George",
+  "region": "Garden Route",
+  "garden_route": true,
+  "venue": "The George Arts Theatre",
+  "venue_address": "The George Arts Theatre, 125 York Street, George Central",
+  "lat": -33.956066,
+  "lng": 22.457985,
+  "geo_source": "venue (as other George Arts Theatre listings)",
+  "price_from": "R120",
+  "ticket_url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1602663500",
+  "source_url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1602663500",
+  "source_name": "Webtickets",
+  "alt_sources": [
+   "https://www.gardenroute.com/wizard-of-oz---pantomime-adventure-from-5th-dec-2026-till-19th-dec-2026_event_op_view_id_3954"
+  ],
+  "image": "",
+  "notes": "Family pantomime by The George Society of Arts. Webtickets lists Wed-Fri 19:00 on 9-11 and 16-18 Dec plus Sat 19 Dec at 10:00 and 14:00 (R120-R150). The gardenroute.com listing gives the run as 5-19 Dec.",
+  "clubs": [],
+  "club_only": false,
+  "last_checked": "2026-12-07"
+ },
+ {
   "id": "2026-12-10-vicbay-to-leentjiesklip-guided-hike-8-km",
   "title": "Vicbay to Leentjiesklip guided hike (8 km)",
   "category": "nature",

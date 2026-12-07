@@ -2636,3 +2636,14 @@ add(title="Christmas seafood buffet at De Vette Mossel Hermanus",category="festi
 add(title="Sanlam 10 km (10 km & 5 km)",category="funrun",start_date="2027-02-24",time="18:00",town="Cape Town",venue="Sanlam Head Office",venue_address="Strand Road, Bellville",price_from="",ticket_url="",source_url="https://runningcalendar.co.za/events/sanlam-10km",source_name="RunningCalendar.co.za",alt_sources=[],notes="Evening 10 km road race and 5 km in Bellville. Entries not open yet (7 Dec 2026).")
 add(title="Dan Luyt 15 km Road Race",category="funrun",start_date="2027-02-28",time="06:00",town="Cape Town",venue="Ipic Aurora Shopping Centre",venue_address="Patterson Street, Aurora, Durbanville",price_from="",ticket_url="",source_url="https://runningcalendar.co.za/events/dan-luyt-15km-road-race",source_name="RunningCalendar.co.za",alt_sources=[],notes="15 km road race in Durbanville. Entries not open yet (7 Dec 2026).")
 add(title="Spartan Harriers Firgrove Challenge (21.1 / 10 / 5 km)",category="funrun",start_date="2027-02-06",time="05:45",town="Cape Town",venue="Cape Academy of Maths, Science and Technology",venue_address="Constantia, Cape Town",price_from="",ticket_url="",source_url="https://runningcalendar.co.za/events/spartan-harriers-firgrove-challenge",source_name="RunningCalendar.co.za",alt_sources=[],notes="Half marathon, 10 km, 5 km and 10 km walk. Entries not open yet (7 Dec 2026).")
+
+# ---------------- Weekly venue watch 7 Dec 2026 ----------------
+# Checked the same day on Webtickets and the gardenroute.com events calendar. Nothing invented.
+_GRE="https://www.gardenroute.com/wizard-of-oz---pantomime-adventure-from-5th-dec-2026-till-19th-dec-2026_event_op_view_id_3954"
+_WOZ="https://www.webtickets.co.za/v2/event.aspx?itemid=1602663500"
+add(title="The Wizard of Oz – A Pantomime Adventure (The George Society of Arts)",category="arts",start_date="2026-12-09",end_date="2026-12-19",
+    occurrences=["2026-12-09","2026-12-10","2026-12-11","2026-12-16","2026-12-17","2026-12-18","2026-12-19"],
+    recurrence="Wed-Fri 19:00 (9-11 and 16-18 Dec); Sat 19 Dec 10:00 and 14:00",time="19:00",town="George",
+    venue="The George Arts Theatre",venue_address="The George Arts Theatre, 125 York Street, George Central",lat=-33.956066,lng=22.457985,geo_source="venue (as other George Arts Theatre listings)",
+    price_from="R120",ticket_url=_WOZ,source_url=_WOZ,source_name="Webtickets",alt_sources=[_GRE],
+    notes="Family pantomime by The George Society of Arts. Webtickets lists Wed-Fri 19:00 on 9-11 and 16-18 Dec plus Sat 19 Dec at 10:00 and 14:00 (R120-R150). The gardenroute.com listing gives the run as 5-19 Dec.")
