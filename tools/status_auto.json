@@ -29,38 +29,6 @@
    "title/notes"
   ]
  ],
- "2026-11-29-surreal-bass": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/#tickets"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/407717-surreal-bass/"
-  ]
- ],
- "2026-12-05-lele-friends": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408924-lele-friends/"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/408924-lele-friends/#tickets"
-  ]
- ],
- "2026-12-06-the-morning-after-band-heroes-live": [
-  [
-   "cancelled",
-   "page text: 'This event has been cancelled' @ https://itickets.co.za/events/487171"
-  ]
- ],
- "2026-12-06-carols-cberg-2026": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/404502-carols-cberg-2026/"
-  ]
- ],
  "2026-12-12-nedbank-sportsa-run-century-city-10-km": [
   [
    "sold out",
@@ -70,11 +38,11 @@
  "2026-12-12-the-jazz-matinee-12th-december-2026": [
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/403478-the-jazz-matinee-12th-december-2026/#tickets"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/403478-the-jazz-matinee-12th-december-2026/"
   ],
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/403478-the-jazz-matinee-12th-december-2026/"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/403478-the-jazz-matinee-12th-december-2026/#tickets"
   ]
  ],
  "2026-12-15-dinner-for-one-a-christmas-performance-at-the-cape": [
@@ -86,21 +54,21 @@
  "2026-12-16-wwg-summer-festival": [
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/#tickets"
+   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/"
   ],
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/"
+   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/#tickets"
   ]
  ],
  "2026-12-16-that-70-s-band-greatest-hits": [
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/#tickets"
   ],
   [
    "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/#tickets"
+   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/"
   ]
  ],
  "2026-12-30-arno-carstens-african-sunrise-at-sandbaai-saal-her": [

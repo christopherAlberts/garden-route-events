@@ -144,7 +144,7 @@ REST=[
    specials=[["Any open day","Rolling seafood buffet. Sessions 12:00 for 12:30 and 18:30 for 19:00. R395 adult, R310 high school, R180 primary school, R70 pre-school, under-3s free. Extras: lobster R390, whole prawns R250 (400 g), oysters R150 for 5"]],
    music=[],
    notes="Name/location check: “Vette Mossel” = De Vette Mossel Grootbrak, the original branch (2004), on the beach near Great Brak River. Open every day in season and in school holidays; other times, check open dates on Dineplan (https://account.dineplan.com/widgetframe/KrNQjPXp) or Facebook. Prices change each year on 1 Dec. 2026 holiday prawn buffets (Easter, Father's Day, Women's Day, Heritage Day; R440 adult) are past. No festive or Dec 2026 special announced yet; year-end functions are being booked.",
-   sources=[S("De Vette Mossel Grootbrak (official site)","https://devettemossel.co.za/grootbrak/"),S("De Vette Mossel bookings & prices","https://devettemossel.co.za/bookings/"),S("Facebook posts via Foodyas (to 6 Oct 2026)","https://www.foodyas.com/ZA/Great-Brak-River/427093387366316/De-Vette-Mossel---Grootbrak"),S("Food-Blog: Heritage Day 2026 prawn buffet","https://www.food-blog.co.za/all-you-can-eat-prawns-and-a-heritage-day-seafood-buffet-at-de-vette-mossel-grootbrak/")],match=["De Vette Mossel"]),
+   sources=[S("De Vette Mossel Grootbrak (official site)","https://devettemossel.co.za/grootbrak/"),S("De Vette Mossel bookings & prices","https://devettemossel.co.za/bookings/"),S("Facebook posts via Foodyas (to 6 Oct 2026)","https://www.foodyas.com/ZA/Great-Brak-River/427093387366316/De-Vette-Mossel---Grootbrak"),S("Food-Blog: Heritage Day 2026 prawn buffet","https://www.food-blog.co.za/all-you-can-eat-prawns-and-a-heritage-day-seafood-buffet-at-de-vette-mossel-grootbrak/")],match=["De Vette Mossel"],not_match=["Hermanus"]),
 ]
 GR={"George","Knysna","Sedgefield","Hoekwil","Wilderness","Hartenbos","Oudtshoorn","Mossel Bay","Plettenberg Bay","Groot Brak"}
 def fetch(url,out):
@@ -187,12 +187,12 @@ def _dates(kind,arg):
 ev=json.load(open(os.path.join(R,"data","events.json")))
 out=[]
 for r in REST:
-    o={k:v for k,v in r.items() if k not in("img","match")}
+    o={k:v for k,v in r.items() if k not in("img","match","not_match")}
     o["garden_route"]=r["town"] in GR; o["last_checked"]=CHECKED
     p="images/r-%s.webp"%r["id"]
     o["image"]=p if r["img"] and fetch(r["img"],os.path.join(R,p)) else ""
     o["image_source"]=r["img"] if o["image"] else ""
-    o["event_ids"]=[e["id"] for e in ev if any(m.lower() in (e["title"]+" "+e["venue"]).lower() for m in r["match"])]
+    o["event_ids"]=[e["id"] for e in ev if any(m.lower() in (e["title"]+" "+e["venue"]).lower() for m in r["match"]) and not any(x.lower() in (e["title"]+" "+e["venue"]+" "+e["town"]).lower() for x in r.get("not_match",[]))]
     c=COORD.get(r["id"])
     if not c and r["id"] in GEOQ:
         g=geocode(GEOQ[r["id"]]); c=(g[0],g[1],"nominatim") if g else None

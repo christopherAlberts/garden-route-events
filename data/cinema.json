@@ -1,8 +1,8 @@
 {
  "source": "https://www.sterkinekor.com",
  "source_note": "Ster-Kinekor website (sterkinekor.com), Garden Route Mall programme",
- "fetched_at": "2026-11-30 08:22",
- "fetched_date": "2026-11-30",
+ "fetched_at": "2026-12-07 08:14",
+ "fetched_date": "2026-12-07",
  "cinema": {
   "name": "Ster-Kinekor Garden Route Mall",
   "town": "George",
@@ -13,29 +13,33 @@
  },
  "now_showing": [
   {
-   "id": 783,
-   "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
+   "id": 820,
+   "title": "Above the Below",
    "section": "now",
-   "url": "https://www.sterkinekor.com/f/andre-rieus-2026-christmas-concert-let-it-snow/783",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/poster/bfb99f77-239a-4c12-9757-c09e86b32d90.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-05",
+   "url": "https://www.sterkinekor.com/f/above-the-below/820",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/poster/67d72ff1-ce5e-4dfa-bf61-a2a92d1d4eb9.jpg?optimizer=image&width=342",
+   "release_date": "2026-12-04",
    "date_label": "",
-   "age_rating": "Parental guidance for 10 - 12",
-   "age": 12,
-   "runtime": "2h 45m",
+   "age_rating": "No Under 13's - L V",
+   "age": 13,
+   "runtime": "1h 26m",
    "genres": [
-    "concert"
+    "thriller"
    ],
    "bookable": true,
-   "trailer": "https://youtu.be/DyKUSEnQapc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/backdrop/a96f2b78-11f9-4842-8aab-98973c64ac57.jpeg?optimizer=image&width=1200",
-   "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n\nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n\nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
+   "trailer": "https://youtu.be/V4XveGCO_lM",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/backdrop/e61852a1-5d42-44cf-8ee9-0f59ca177aa9.jpg?optimizer=image&width=1200",
+   "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
    "director": "",
-   "cast": [],
+   "cast": [
+    "Idris Elba",
+    "Caitlin FitzGerald",
+    "Hero Fiennes Tiffin"
+   ],
    "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
+   "country": "United Kingdom, United States",
+   "imdb_id": "tt29634374",
+   "tmdb_id": "1198746",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -73,7 +77,7 @@
    "title": "Cat in the Hat,The",
    "section": "now",
    "url": "https://www.sterkinekor.com/f/cat-in-the-hat-the/802",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/poster/763e111f-6934-4291-ba66-8a3d44df5dfb.jpeg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/poster/83504b74-1de4-4bb9-9458-52d5f2551782.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-04",
    "date_label": "",
    "age_rating": "Parental guidance - V PPS",
@@ -84,7 +88,7 @@
    ],
    "bookable": true,
    "trailer": "https://youtu.be/j3o7Xe1lVyI",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/backdrop/dfd82b9c-9e85-450c-a518-325f68d41a36.jpg?optimizer=image&width=1200",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/backdrop/519af62b-2232-4f1e-83e6-698cd95c925e.jpeg?optimizer=image&width=1200",
    "synopsis": "Doing what he does best, the Cat spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they've never seen before. Our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC) to cheer up Gabby and Sebastian, a pair of siblings struggling to move to a new town. Known for taking things too far, this could be this agent of chaos' last chance to prove himself...or lose his magical hat!",
    "director": "",
    "cast": [
@@ -115,8 +119,8 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/do-you-remember-781/poster/f84ad994-dd96-4a13-9b68-f2e8fd8df867.png?optimizer=image&width=342",
    "release_date": "2026-11-27",
    "date_label": "",
-   "age_rating": "TBA",
-   "age": null,
+   "age_rating": "Parental guidance for 7-9",
+   "age": 9,
    "runtime": "1h 42m",
    "genres": [
     "drama"
@@ -131,45 +135,6 @@
    "country": "",
    "imdb_id": "",
    "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 805,
-   "title": "Ebenezer: A Christmas Carol",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/ebenezer-a-christmas-carol/805",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/ebenezer-a-christmas-carol-805/poster/2908fb9a-1aa8-4182-8519-9a0b54d1d6a7.jpg?optimizer=image&width=342",
-   "release_date": "2026-11-13",
-   "date_label": "",
-   "age_rating": "Parental guidance for 10 - 12 - H",
-   "age": 12,
-   "runtime": "1h 55m",
-   "genres": [
-    "fantasy"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/Ju6MHWBAKCc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/ebenezer-a-christmas-carol-805/backdrop/c4e6daff-f731-408c-8d2d-c99d5166b8d5.jpg?optimizer=image&width=1200",
-   "synopsis": "Ebenezer Scrooge embarks on a supernatural journey to face his past, present and future and fight for a second chance at happiness.",
-   "director": "",
-   "cast": [
-    "Sam Claflin",
-    "Daisy Ridley",
-    "Ian McKellen",
-    "Andrea Riseborough",
-    "Johnny Depp",
-    "Ellie Bamber",
-    "Arthur Conti",
-    "Tramell Tillman",
-    "Eva Wishart",
-    "Zac Wishart"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt38773219",
-   "tmdb_id": "1567605",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -297,7 +262,7 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/hunger-games-the-sunrise-on-the-reaping-711/poster/2a6a2eac-24e0-44b6-b655-3f8340fe395c.jpeg?optimizer=image&width=342",
    "release_date": "2026-11-20",
    "date_label": "",
-   "age_rating": "No Under 13's",
+   "age_rating": "No Under 13's - L V",
    "age": 13,
    "runtime": "2h 38m",
    "genres": [
@@ -405,166 +370,26 @@
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
-  },
-  {
-   "id": 813,
-   "title": "You Can See Everything",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/you-can-see-everything/813",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/you-can-see-everything-813/poster/869b8338-3967-4297-b0a8-7c0d8e1fef19.jpg?optimizer=image&width=342",
-   "release_date": "2026-11-20",
-   "date_label": "",
-   "age_rating": "No Under 16's - L N",
-   "age": 16,
-   "runtime": "2h 54m",
-   "genres": [
-    "documentary"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/dBZLSHigQ-c",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/you-can-see-everything-813/backdrop/32fef996-7754-4e1c-83fd-3c170fb4ec06.jpg?optimizer=image&width=1200",
-   "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "director": "",
-   "cast": [
-    "Amanda Seyfried",
-    "Christopher Abbott",
-    "Nathan Fielder",
-    "Lance Oppenheim",
-    "Elizabeth Holmes",
-    "Billy Evans",
-    "Christian Rasmus Holmes IV",
-    "Noel Anne",
-    "Gary Wilmes",
-    "Phillip Andre Botello"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt45368240",
-   "tmdb_id": "1765072",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
   }
  ],
  "coming_soon": [
-  {
-   "id": 820,
-   "title": "Above the Below",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/above-the-below/820",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/poster/67d72ff1-ce5e-4dfa-bf61-a2a92d1d4eb9.jpg?optimizer=image&width=342",
-   "release_date": "2026-12-04",
-   "date_label": "04 Dec",
-   "age_rating": "No Under 13's",
-   "age": null,
-   "runtime": "1h 26m",
-   "genres": [
-    "thriller"
-   ],
-   "bookable": false,
-   "trailer": "https://youtu.be/V4XveGCO_lM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/backdrop/e61852a1-5d42-44cf-8ee9-0f59ca177aa9.jpg?optimizer=image&width=1200",
-   "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
-   "director": "",
-   "cast": [
-    "Idris Elba",
-    "Caitlin FitzGerald",
-    "Hero Fiennes Tiffin"
-   ],
-   "language": "English",
-   "country": "United Kingdom, United States",
-   "imdb_id": "tt29634374",
-   "tmdb_id": "1198746",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 802,
-   "title": "Cat in the Hat,The",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/cat-in-the-hat-the/802",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/poster/763e111f-6934-4291-ba66-8a3d44df5dfb.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-04",
-   "date_label": "04 Dec",
-   "age_rating": "Parental guidance - V PPS",
-   "age": 8,
-   "runtime": "1h 47m",
-   "genres": [
-    "animation"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/j3o7Xe1lVyI",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/cat-in-the-hat-the-802/backdrop/dfd82b9c-9e85-450c-a518-325f68d41a36.jpg?optimizer=image&width=1200",
-   "synopsis": "Doing what he does best, the Cat spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they've never seen before. Our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC) to cheer up Gabby and Sebastian, a pair of siblings struggling to move to a new town. Known for taking things too far, this could be this agent of chaos' last chance to prove himself...or lose his magical hat!",
-   "director": "",
-   "cast": [
-    "America Ferrera",
-    "Giancarlo Esposito",
-    "Bill Hader",
-    "Paula Pell",
-    "Tituss Burgess",
-    "Matt Berry",
-    "Bowen Yang",
-    "Quinta Brunson",
-    "Xochitl Gomez",
-    "Tiago Martinez"
-   ],
-   "language": "English",
-   "country": "United Kingdom, United States",
-   "imdb_id": "tt2321555",
-   "tmdb_id": "1117898",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 783,
-   "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/andre-rieus-2026-christmas-concert-let-it-snow/783",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/poster/bfb99f77-239a-4c12-9757-c09e86b32d90.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-05",
-   "date_label": "05 Dec",
-   "age_rating": "Parental guidance for 10 - 12",
-   "age": 12,
-   "runtime": "2h 45m",
-   "genres": [
-    "concert"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/DyKUSEnQapc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/backdrop/a96f2b78-11f9-4842-8aab-98973c64ac57.jpeg?optimizer=image&width=1200",
-   "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n\nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n\nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
   {
    "id": 826,
    "title": "Debut, The",
    "section": "soon",
    "url": "https://www.sterkinekor.com/f/debut-the/826",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/poster/c8ed63f7-03c6-431a-97b4-0bddd2e4ea75.jpg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/poster/711325bb-f915-4850-b42b-367233c48267.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-11",
    "date_label": "11 Dec",
    "age_rating": "TBA",
    "age": null,
-   "runtime": "1h 30m",
+   "runtime": "1h 44m",
    "genres": [
-    "musical",
-    "comedy",
     "drama"
    ],
    "bookable": false,
-   "trailer": "",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/backdrop/b2c7750b-4ac2-4614-8c58-825ddd7b8e89.jpg?optimizer=image&width=1200",
+   "trailer": "https://youtu.be/n7xbC3RUsZA",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/backdrop/f99b1b51-8d3b-48a4-810a-07ab1c394465.jpeg?optimizer=image&width=1200",
    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
    "director": "",
    "cast": [
@@ -597,10 +422,9 @@
    "date_label": "11 Dec",
    "age_rating": "TBA",
    "age": null,
-   "runtime": "1h 30m",
+   "runtime": "1h 54m",
    "genres": [
-    "drama",
-    "thriller"
+    "drama"
    ],
    "bookable": false,
    "trailer": "https://youtu.be/wQbKYa-hXp4",
@@ -742,20 +566,18 @@
    "title": "Angry Birds Movie 3, The",
    "section": "soon",
    "url": "https://www.sterkinekor.com/f/angry-birds-movie-3-the/803",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/poster/7c2fd994-7c79-4dc7-a11a-b8deeeb33ca3.jpg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/poster/17b60834-2f7e-45b7-a083-51e8d3051323.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-25",
    "date_label": "25 Dec",
    "age_rating": "Parental guidance",
    "age": null,
    "runtime": "1h 38m",
    "genres": [
-    "animation",
-    "comedy",
-    "family"
+    "animation"
    ],
    "bookable": false,
    "trailer": "https://youtu.be/O4hfTxCUloc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/backdrop/472bdd2c-e0c3-4d2a-959e-b2513567b57b.jpg?optimizer=image&width=1200",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/backdrop/abacaca9-5167-4858-add6-91d149d82905.jpeg?optimizer=image&width=1200",
    "synopsis": "Red faces his greatest challenge yet… surviving fatherhood.",
    "director": "",
    "cast": [
@@ -794,7 +616,7 @@
     "adventure",
     "comedy"
    ],
-   "bookable": false,
+   "bookable": true,
    "trailer": "https://youtu.be/m3hJKJx2vSM",
    "backdrop": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/backdrop/229276b8-4b47-441e-ae76-d4c2d9c7deac.jpg?optimizer=image&width=1200",
    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -834,7 +656,7 @@
     "drama"
    ],
    "bookable": false,
-   "trailer": "",
+   "trailer": "https://www.youtube.com/watch?v=a5ScBmQ3zwA",
    "backdrop": "https://images.filmgrail.com/mediaserver/movies/i-play-rocky-835/backdrop/61c90f3f-adf1-47d6-a471-39ebaf883ae1.jpeg?optimizer=image&width=1200",
    "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role. The movie becomes the biggest box office hit of 1976, notching ten Oscar nominations and winning Best Picture. The true story of the making of the iconic movie Rocky.",
    "director": "",
@@ -875,7 +697,7 @@
     "thriller"
    ],
    "bookable": false,
-   "trailer": "",
+   "trailer": "https://www.youtube.com/watch?v=Iu2RemBVKdE",
    "backdrop": "https://images.filmgrail.com/mediaserver/movies/beekeeper-2-the-838/backdrop/ddf88884-ac99-473e-b043-9009962f7828.jpg?optimizer=image&width=1200",
    "synopsis": "Now a wanted man, former government assassin Adam Clay continues his vendetta against those who wronged him.",
    "director": "",
