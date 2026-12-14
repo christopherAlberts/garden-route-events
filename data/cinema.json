@@ -1,8 +1,8 @@
 {
  "source": "https://www.sterkinekor.com",
  "source_note": "Ster-Kinekor website (sterkinekor.com), Garden Route Mall programme",
- "fetched_at": "2026-12-07 08:14",
- "fetched_date": "2026-12-07",
+ "fetched_at": "2026-12-14 08:16",
+ "fetched_date": "2026-12-14",
  "cinema": {
   "name": "Ster-Kinekor Garden Route Mall",
   "town": "George",
@@ -24,7 +24,8 @@
    "age": 13,
    "runtime": "1h 26m",
    "genres": [
-    "thriller"
+    "thriller",
+    "sci fi"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/V4XveGCO_lM",
@@ -40,6 +41,114 @@
    "country": "United Kingdom, United States",
    "imdb_id": "tt29634374",
    "tmdb_id": "1198746",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 783,
+   "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/andre-rieus-2026-christmas-concert-let-it-snow/783",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/poster/bfb99f77-239a-4c12-9757-c09e86b32d90.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-05",
+   "date_label": "",
+   "age_rating": "Parental guidance for 10 - 12",
+   "age": 12,
+   "runtime": "2h 45m",
+   "genres": [
+    "concert"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/DyKUSEnQapc",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/backdrop/a96f2b78-11f9-4842-8aab-98973c64ac57.jpeg?optimizer=image&width=1200",
+   "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n\nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n\nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
+   "director": "",
+   "cast": [],
+   "language": "English",
+   "country": "",
+   "imdb_id": "",
+   "tmdb_id": "",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 803,
+   "title": "Angry Birds Movie 3, The",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/angry-birds-movie-3-the/803",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/poster/e424681a-1409-4e45-b3a6-dde9077dc668.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-25",
+   "date_label": "",
+   "age_rating": "Parental guidance",
+   "age": 8,
+   "runtime": "1h 38m",
+   "genres": [
+    "animation",
+    "family"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/O4hfTxCUloc",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/backdrop/b1b4ad04-1376-4a39-b600-8c5e4437e654.jpeg?optimizer=image&width=1200",
+   "synopsis": "Red faces his greatest challenge yet… surviving fatherhood.",
+   "director": "",
+   "cast": [
+    "Nikki Glaser",
+    "Josh Gad",
+    "Lily James",
+    "Danny McBride",
+    "Jason Sudeikis",
+    "Sam Richardson",
+    "Rachel Bloom",
+    "James Austin Johnson",
+    "Keke Palmer",
+    "Emma Myers"
+   ],
+   "language": "English",
+   "country": "Finland, Hong Kong, India, Japan, United Kingdom, United States",
+   "imdb_id": "tt32557122",
+   "tmdb_id": "1300926",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 712,
+   "title": "Avengers: Doomsday",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/avengers-doomsday/712",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/poster/298ee386-5425-497e-a5d9-18bf00adfc39.jpg?optimizer=image&width=342",
+   "release_date": "2026-12-18",
+   "date_label": "",
+   "age_rating": "No Under 13's - L V (PPS)",
+   "age": 13,
+   "runtime": "2h 46m",
+   "genres": [
+    "adventure",
+    "superhero"
+   ],
+   "bookable": true,
+   "trailer": "https://www.youtube.com/watch?v=M2HRdntayTA",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/backdrop/14a562f3-82d5-497b-8e27-be35752f0eaa.jpg?optimizer=image&width=1200",
+   "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\n\nAVENGERS: DOOMSDAY contains several sequences with flashing lights that may affect those who are susceptible to photosensitive epilepsy or have other photosensitivities.",
+   "director": "",
+   "cast": [
+    "Kelsey Grammer",
+    "David Harbour",
+    "Tom Hiddleston",
+    "Ian McKellen",
+    "Vanessa Kirby",
+    "Sebastian Stan",
+    "Channing Tatum",
+    "Patrick Stewart",
+    "Paul Rudd",
+    "Anthony Mackie"
+   ],
+   "language": "English",
+   "country": "United States",
+   "imdb_id": "tt21357150",
+   "tmdb_id": "1003596",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -84,6 +193,7 @@
    "age": 8,
    "runtime": "1h 47m",
    "genres": [
+    "family",
     "animation"
    ],
    "bookable": true,
@@ -112,6 +222,46 @@
    ]
   },
   {
+   "id": 826,
+   "title": "Debut, The",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/debut-the/826",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/poster/711325bb-f915-4850-b42b-367233c48267.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-11",
+   "date_label": "",
+   "age_rating": "No Under 16's - L",
+   "age": 16,
+   "runtime": "1h 44m",
+   "genres": [
+    "drama",
+    "art"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/n7xbC3RUsZA",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/backdrop/f99b1b51-8d3b-48a4-810a-07ab1c394465.jpeg?optimizer=image&width=1200",
+   "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "director": "",
+   "cast": [
+    "Julianne Moore",
+    "Paul Giamatti",
+    "Jesse Eisenberg",
+    "Halle Bailey",
+    "Havana Rose Liu",
+    "Bernadette Peters",
+    "Cara Buono",
+    "Lilli Cooper",
+    "Colton Ryan",
+    "Maulik Pancholy"
+   ],
+   "language": "English",
+   "country": "United States",
+   "imdb_id": "tt34718200",
+   "tmdb_id": "1391239",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
    "id": 781,
    "title": "Do You Remember",
    "section": "now",
@@ -135,6 +285,47 @@
    "country": "",
    "imdb_id": "",
    "tmdb_id": "",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 713,
+   "title": "Dune: Part Three",
+   "section": "now",
+   "url": "https://www.sterkinekor.com/f/dune-part-three/713",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/poster/e27f0af8-27fe-4d5f-8d56-50e572aa1c47.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-18",
+   "date_label": "",
+   "age_rating": "No Under 13's - L V PPS",
+   "age": 13,
+   "runtime": "2h 30m",
+   "genres": [
+    "action",
+    "adventure",
+    "sci fi"
+   ],
+   "bookable": true,
+   "trailer": "https://youtu.be/5rQZ5fWNNEY",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/backdrop/e80e1270-dd17-4ba2-a723-8a832d13288c.jpeg?optimizer=image&width=1200",
+   "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
+   "director": "",
+   "cast": [
+    "Josh Brolin",
+    "Léa Seydoux",
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Javier Bardem",
+    "Jason Momoa",
+    "Anya Taylor-Joy",
+    "Charlotte Rampling",
+    "Robert Pattinson",
+    "Zendaya"
+   ],
+   "language": "English",
+   "country": "United States",
+   "imdb_id": "tt31378509",
+   "tmdb_id": "1170608",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -186,7 +377,7 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/heart-of-the-beast-703/poster/41c98b08-1488-402d-97d6-cc775f82a423.jpg?optimizer=image&width=342",
    "release_date": "2026-09-25",
    "date_label": "",
-   "age_rating": "No Under 13's - L V",
+   "age_rating": "No Under 13's",
    "age": 13,
    "runtime": "1h 42m",
    "genres": [
@@ -233,7 +424,8 @@
    "age": 8,
    "runtime": "1h 49m",
    "genres": [
-    "animation"
+    "animation",
+    "family"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/GF7Atpu2pHY",
@@ -266,7 +458,8 @@
    "age": 13,
    "runtime": "2h 38m",
    "genres": [
-    "sci fi"
+    "sci fi",
+    "adventure"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/nDGMN1EooAo",
@@ -294,120 +487,30 @@
    ]
   },
   {
-   "id": 801,
-   "title": "Wicker",
+   "id": 641,
+   "title": "Samson Et Dalila (Saint-Saëns) - Metropolitan Opera",
    "section": "now",
-   "url": "https://www.sterkinekor.com/f/wicker/801",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/wicker-801/poster/b927defa-37ef-4d8e-a7d7-78e6433f225f.jpeg?optimizer=image&width=342",
-   "release_date": "2026-11-20",
-   "date_label": "",
-   "age_rating": "No Under 16's - L S",
-   "age": 16,
-   "runtime": "1h 45m",
-   "genres": [
-    "romance"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/jf4XQXLKD8c",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/wicker-801/backdrop/f3b674be-b6a0-4e6c-b195-7fc094fcd77f.jpeg?optimizer=image&width=1200",
-   "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-   "director": "",
-   "cast": [
-    "Elizabeth Debicki",
-    "Peter Dinklage",
-    "Richard E. Grant",
-    "Alexander Skarsgård",
-    "Nabhaan Rizwan",
-    "Olivia Colman",
-    "Ella Bruccoleri",
-    "Scott Alexander Young",
-    "Marli Siu",
-    "Kiell Smith-Bynoe"
-   ],
-   "language": "English",
-   "country": "United Kingdom, United States",
-   "imdb_id": "tt29611136",
-   "tmdb_id": "1195803",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 753,
-   "title": "Wildwood",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/wildwood/753",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/wildwood-753/poster/cc60ed39-7e8a-4d65-a254-7f7a8e19cd76.jpg?optimizer=image&width=342",
-   "release_date": "2026-10-23",
+   "url": "https://www.sterkinekor.com/f/samson-et-dalila-saint-saens-metropolitan-opera/641",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/poster/f7c9ee33-e687-4f8e-a664-a22269e616ff.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-13",
    "date_label": "",
    "age_rating": "Parental guidance for 10 - 12",
    "age": 12,
-   "runtime": "2h 10m",
+   "runtime": "3h 54m",
    "genres": [
-    "animation"
+    "opera",
+    "art"
    ],
    "bookable": true,
-   "trailer": "https://www.youtube.com/watch?v=04V07p8EYVo",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/wildwood-753/backdrop/4a0a7dbc-373b-4021-ad8a-cc7ca2d72be4.jpg?optimizer=image&width=1200",
-   "synopsis": "Prue and her classmate Curtis are drawn into a forbidden magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to save Prue’s kidnapped baby brother, Mac, from the crows led by a mysterious woman named Alexandra.",
-   "director": "Travis Knight",
-   "cast": [
-    "Mahershala Ali",
-    "Jake Johnson",
-    "Maya Erskine",
-    "Angela Bassett",
-    "Len Cariou",
-    "Jemaine Clement",
-    "Charlie Day",
-    "Richard E. Grant",
-    "Marc Evan Jackson",
-    "Awkwafina"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt2056785",
-   "tmdb_id": "791523",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  }
- ],
- "coming_soon": [
-  {
-   "id": 826,
-   "title": "Debut, The",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/debut-the/826",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/poster/711325bb-f915-4850-b42b-367233c48267.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-11",
-   "date_label": "11 Dec",
-   "age_rating": "TBA",
-   "age": null,
-   "runtime": "1h 44m",
-   "genres": [
-    "drama"
-   ],
-   "bookable": false,
-   "trailer": "https://youtu.be/n7xbC3RUsZA",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/debut-the-826/backdrop/f99b1b51-8d3b-48a4-810a-07ab1c394465.jpeg?optimizer=image&width=1200",
-   "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "trailer": "https://youtu.be/BEGgmm3v0tM",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/backdrop/4318a2d5-0e86-456a-bff7-201880d452bb.jpeg?optimizer=image&width=1200",
+   "synopsis": "Sacred, scandalous, and irresistibly alluring, Saint-Saëns’s spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met’s larger-than-life production. Featuring a massive orchestra and chorus and some of opera’s most spellbinding tunes, this masterpiece of French grand opera is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo-soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide.",
    "director": "",
-   "cast": [
-    "Julianne Moore",
-    "Paul Giamatti",
-    "Jesse Eisenberg",
-    "Halle Bailey",
-    "Havana Rose Liu",
-    "Bernadette Peters",
-    "Cara Buono",
-    "Lilli Cooper",
-    "Colton Ryan",
-    "Maulik Pancholy"
-   ],
+   "cast": [],
    "language": "English",
-   "country": "United States",
-   "imdb_id": "tt34718200",
-   "tmdb_id": "1391239",
+   "country": "",
+   "imdb_id": "",
+   "tmdb_id": "",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -415,18 +518,18 @@
   {
    "id": 390,
    "title": "Zero A.D: The Birth of Christ",
-   "section": "soon",
+   "section": "now",
    "url": "https://www.sterkinekor.com/f/zero-ad-the-birth-of-christ/390",
    "poster": "https://images.filmgrail.com/mediaserver/movies/zero-ad-the-birth-of-christ-390/poster/d2eddf6f-fb58-470c-8378-463915a98312.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-11",
-   "date_label": "11 Dec",
-   "age_rating": "TBA",
-   "age": null,
+   "date_label": "",
+   "age_rating": "Parental guidance for 10 - 12 - V",
+   "age": 12,
    "runtime": "1h 54m",
    "genres": [
     "drama"
    ],
-   "bookable": false,
+   "bookable": true,
    "trailer": "https://youtu.be/wQbKYa-hXp4",
    "backdrop": "https://images.filmgrail.com/mediaserver/movies/zero-ad-the-birth-of-christ-390/backdrop/2c6891df-f408-4db5-99b2-c859942b8857.jpeg?optimizer=image&width=1200",
    "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
@@ -450,35 +553,9 @@
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
-  },
-  {
-   "id": 641,
-   "title": "Samson Et Dalila (Saint-Saëns) - Metropolitan Opera",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/samson-et-dalila-saint-saens-metropolitan-opera/641",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/poster/f7c9ee33-e687-4f8e-a664-a22269e616ff.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-13",
-   "date_label": "13 Dec",
-   "age_rating": "Parental guidance for 10 - 12",
-   "age": 12,
-   "runtime": "3h 54m",
-   "genres": [
-    "opera"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/BEGgmm3v0tM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/backdrop/4318a2d5-0e86-456a-bff7-201880d452bb.jpeg?optimizer=image&width=1200",
-   "synopsis": "Sacred, scandalous, and irresistibly alluring, Saint-Saëns’s spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met’s larger-than-life production. Featuring a massive orchestra and chorus and some of opera’s most spellbinding tunes, this masterpiece of French grand opera is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo-soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide.",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
+  }
+ ],
+ "coming_soon": [
   {
    "id": 712,
    "title": "Avengers: Doomsday",
@@ -487,18 +564,17 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/poster/298ee386-5425-497e-a5d9-18bf00adfc39.jpg?optimizer=image&width=342",
    "release_date": "2026-12-18",
    "date_label": "18 Dec",
-   "age_rating": "TBA",
-   "age": null,
+   "age_rating": "No Under 13's - L V (PPS)",
+   "age": 13,
    "runtime": "2h 46m",
    "genres": [
-    "sci fi",
-    "action",
-    "adventure"
+    "adventure",
+    "superhero"
    ],
    "bookable": true,
    "trailer": "https://www.youtube.com/watch?v=M2HRdntayTA",
    "backdrop": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/backdrop/14a562f3-82d5-497b-8e27-be35752f0eaa.jpg?optimizer=image&width=1200",
-   "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+   "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\n\nAVENGERS: DOOMSDAY contains several sequences with flashing lights that may affect those who are susceptible to photosensitive epilepsy or have other photosensitivities.",
    "director": "",
    "cast": [
     "Kelsey Grammer",
@@ -528,9 +604,9 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/poster/e27f0af8-27fe-4d5f-8d56-50e572aa1c47.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-18",
    "date_label": "18 Dec",
-   "age_rating": "TBA",
-   "age": null,
-   "runtime": "2h 25m",
+   "age_rating": "No Under 13's - L V PPS",
+   "age": 13,
+   "runtime": "2h 30m",
    "genres": [
     "action",
     "adventure",
@@ -566,18 +642,19 @@
    "title": "Angry Birds Movie 3, The",
    "section": "soon",
    "url": "https://www.sterkinekor.com/f/angry-birds-movie-3-the/803",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/poster/17b60834-2f7e-45b7-a083-51e8d3051323.jpeg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/poster/e424681a-1409-4e45-b3a6-dde9077dc668.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-25",
    "date_label": "25 Dec",
    "age_rating": "Parental guidance",
-   "age": null,
+   "age": 8,
    "runtime": "1h 38m",
    "genres": [
-    "animation"
+    "animation",
+    "family"
    ],
-   "bookable": false,
+   "bookable": true,
    "trailer": "https://youtu.be/O4hfTxCUloc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/backdrop/abacaca9-5167-4858-add6-91d149d82905.jpeg?optimizer=image&width=1200",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/angry-birds-movie-3-the-803/backdrop/b1b4ad04-1376-4a39-b600-8c5e4437e654.jpeg?optimizer=image&width=1200",
    "synopsis": "Red faces his greatest challenge yet… surviving fatherhood.",
    "director": "",
    "cast": [
@@ -605,20 +682,18 @@
    "title": "Jumanji: Open World",
    "section": "soon",
    "url": "https://www.sterkinekor.com/f/jumanji-open-world/804",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/poster/d06b9dd6-9947-4f18-8acc-2299c4e995e2.jpeg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/poster/8ab749bf-161b-4d64-a332-bfb287109d8d.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-25",
    "date_label": "25 Dec",
-   "age_rating": "TBA",
-   "age": null,
+   "age_rating": "Parental guidance for 10 - 12 - L V",
+   "age": 12,
    "runtime": "2h 01m",
    "genres": [
-    "fantasy",
-    "adventure",
-    "comedy"
+    "adventure"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/m3hJKJx2vSM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/backdrop/229276b8-4b47-441e-ae76-d4c2d9c7deac.jpg?optimizer=image&width=1200",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/backdrop/6fd209c2-716a-4f25-95c6-6b268c5b1ca1.jpeg?optimizer=image&width=1200",
    "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
    "director": "",
    "cast": [
@@ -649,9 +724,9 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/i-play-rocky-835/poster/518865bb-9d42-452c-b565-9ff13f09f14c.jpeg?optimizer=image&width=342",
    "release_date": "2027-01-01",
    "date_label": "01 Jan",
-   "age_rating": "TBA",
+   "age_rating": "No Under 13's",
    "age": null,
-   "runtime": "1h 30m",
+   "runtime": "2h 08m",
    "genres": [
     "drama"
    ],
@@ -688,9 +763,9 @@
    "poster": "https://images.filmgrail.com/mediaserver/movies/beekeeper-2-the-838/poster/17d03c7d-1474-4e96-953a-af77b01dbf42.jpg?optimizer=image&width=342",
    "release_date": "2027-01-15",
    "date_label": "15 Jan",
-   "age_rating": "TBA",
+   "age_rating": "No Under 16's",
    "age": null,
-   "runtime": "1h 30m",
+   "runtime": "1h 57m",
    "genres": [
     "action",
     "crime",
@@ -773,7 +848,8 @@
    "age": 12,
    "runtime": "2h 35m",
    "genres": [
-    "ballet"
+    "ballet",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/7cBEtpbOf7U",
@@ -801,7 +877,8 @@
    "age": 12,
    "runtime": "3h 15m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",
@@ -829,7 +906,8 @@
    "age": 12,
    "runtime": "2h 20m",
    "genres": [
-    "ballet"
+    "ballet",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/7cBEtpbOf7U",
@@ -857,7 +935,8 @@
    "age": 12,
    "runtime": "3h 00m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",
@@ -885,7 +964,8 @@
    "age": 12,
    "runtime": "4h 24m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",
@@ -913,7 +993,8 @@
    "age": 12,
    "runtime": "2h 05m",
    "genres": [
-    "ballet"
+    "ballet",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/7cBEtpbOf7U",
@@ -941,7 +1022,8 @@
    "age": 12,
    "runtime": "3h 21m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",
@@ -969,7 +1051,8 @@
    "age": 12,
    "runtime": "1h 30m",
    "genres": [
-    "ballet"
+    "ballet",
+    "art"
    ],
    "bookable": true,
    "trailer": "",
@@ -997,7 +1080,8 @@
    "age": 12,
    "runtime": "2h 21m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",
@@ -1025,7 +1109,8 @@
    "age": 12,
    "runtime": "6h 05m",
    "genres": [
-    "opera"
+    "opera",
+    "art"
    ],
    "bookable": true,
    "trailer": "https://youtu.be/BEGgmm3v0tM",

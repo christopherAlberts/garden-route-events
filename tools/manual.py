@@ -1114,10 +1114,10 @@ add(title="Daylight Robbery! Flowers' defences against nectar robbers (talk by D
     ticket_url="https://www.quicket.co.za/events/399941-daylight-robbery-flowers-defenses-against-nectar-robbers/",source_url="https://www.quicket.co.za/events/399941-daylight-robbery-flowers-defenses-against-nectar-robbers/",source_name="Quicket",
     notes="Public talk on pollination and nectar robbers by NMU's pollination specialist (Department of Conservation Management). R80.",
     lat=-33.96075,lng=22.5347443,geo_source="event page",_img="https://images.quicket.co.za/0997234_0.jpeg")
-add(title="Jak de Priester & Cindy Swanepoel – Punt in die Wind",category="concert",start_date="2026-12-26",time="11:00",town="Mossel Bay",
+add(title="Jak de Priester – Punt in die Wind",category="concert",start_date="2026-12-22",time="20:00",town="Mossel Bay",
     venue="Mossel Bay Stadsaal (Town Hall)",venue_address="101 Marsh Street, Mossel Bay",price_from="R250",
-    ticket_url="https://itickets.co.za/events/486214",source_url="https://itickets.co.za/events/486214",source_name="iTickets",
-    notes="Part of Punt in die Wind Kunste-Week. The iTickets page says 11:00; the festival programme on the same page says 13:00, so check the time.")
+    ticket_url="https://itickets.co.za/events/486214",source_url="https://itickets.co.za/events/486214",source_name="iTickets",alt_sources=["https://visitmosselbay.co.za/event/jak-de-priester-punt-in-die-wind-kunstefees/"],
+    notes="Part of Punt in die Wind Kunste-Week. Moved: on 14 Dec 2026 iTickets lists Tue 22 Dec 2026 at 20:00 (earlier 26 Dec 11:00), matching the Visit Mossel Bay programme.")
 add(title="Wouter Basson Story Evening (SASFA Footprint)",category="arts",start_date="2026-10-23",time="Doors 18:00, start 18:30",town="Mossel Bay",
     venue="Diaz Hotel and Resort",venue_address="1 Beach East Boulevard, Die Voor Bay, Mossel Bay",price_from="R320",
     ticket_url="https://itickets.co.za/events/487146",source_url="https://itickets.co.za/events/487146",source_name="iTickets",
@@ -1888,7 +1888,7 @@ add(title="Tuesday Ribs & Live Music at Sol Fire",category="concert",start_date=
     notes="Sticky pork ribs special with live music by local musicians every Tuesday 3 Nov to 31 Dec 2026. Price not listed (contact the restaurant); bookings recommended: solkitchenplett@gmail.com.")
 add(title="Christmas Lunch Buffet at Fairway Terrace Restaurant (Protea Hotel George King George)",category="festive",start_date="2026-12-25",time="",town="George",
     venue="Fairway Terrace Restaurant, Protea Hotel George King George",venue_address="Protea Hotel by Marriott George King George, George",price_from="R695 pp",
-    ticket_url="https://www.morecravings.com/nl/george/venues/fairway-terrace-restaurant",source_url="https://www.morecravings.com/nl/george/venues/fairway-terrace-restaurant",source_name="Marriott MoreCravings (hotel offers)",alt_sources=[],
+    ticket_url="https://www.morecravings.com/nl/george/venues/fairway-terrace-restaurant",source_url="https://www.morecravings.com/nl/george/venues/fairway-terrace-restaurant",source_name="Marriott MoreCravings (hotel offers)",alt_sources=["https://visitgeorge.co.za/christmas-lunch-protea-hotels-by-marriott/"],
     notes="Festive lunch buffet with a complimentary glass of bubbly. Adults R695, children 4-12 R348, under 3 free (one free child per paying adult). Book: Protea.kinggeorge@marriott.com or 044 874 7659.")
 add(title="Nianell live in Sedgefield",category="concert",start_date="2026-11-20",time="18:00",town="Sedgefield",venue="NG Kerk Sedgefield",venue_address="",price_from="R190",
     ticket_url="https://www.toodoo.co.za/nianell-live-in-sedgefield/",source_url="https://www.toodoo.co.za/nianell-live-in-sedgefield/",source_name="toodoo.co.za",alt_sources=[],
@@ -2647,3 +2647,122 @@ add(title="The Wizard of Oz – A Pantomime Adventure (The George Society of Art
     venue="The George Arts Theatre",venue_address="The George Arts Theatre, 125 York Street, George Central",lat=-33.956066,lng=22.457985,geo_source="venue (as other George Arts Theatre listings)",
     price_from="R120",ticket_url=_WOZ,source_url=_WOZ,source_name="Webtickets",alt_sources=[_GRE],
     notes="Family pantomime by The George Society of Arts. Webtickets lists Wed-Fri 19:00 on 9-11 and 16-18 Dec plus Sat 19 Dec at 10:00 and 14:00 (R120-R150). The gardenroute.com listing gives the run as 5-19 Dec.")
+
+# ---------------- Weekly refresh 14 Dec 2026 ----------------
+# Hand-checked on the source URL the same day (14 Dec 2026). Nothing invented; gaps are left empty and conflicts are noted.
+_VMB="https://visitmosselbay.co.za/event/"
+_VG14="https://visitgeorge.co.za/"
+_KD14="https://www.knysna.n2rs.com/knysna-diary-december.html"
+add(title="Paradisco – On The Island (Stanley Island, Plett)",category="concert",start_date="2026-12-27",time="12:00-21:00",town="Plettenberg Bay",
+    venue="Island Beach Bar, Stanley Island",venue_address="Stanley Island, Plettenberg Bay",price_from="R750",
+    ticket_url="https://paradisco.howler.co.za/paradisco27dec26",source_url="https://paradisco.howler.co.za/paradisco27dec26",source_name="Howler",
+    notes="Disco-to-house day party on Stanley Island in the Keurbooms lagoon. Line-up: The Disco Pirates, Abby Nurock, Roz, Dean Fuel, Kal C, Kix. No under-23s. From R750 on Howler.",
+    _img="https://d1as2iufift1z3.cloudfront.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjY3OTcyLCJwdXIiOiJibG9iX2lkIn19--9e5829b1afb731623f4663f2a888051fe303f5fe/PDPLETT26_Lineup_16x9.png")
+add(title="Brinkley's River Village Christmas Market",category="market",start_date="2026-12-16",end_date="2026-12-23",time="09:00-14:00",town="Klein Brak",
+    venue="Brinkley's River Village",venue_address="R102, Klein Brak River, Mossel Bay",price_from="",ticket_url="",
+    source_url=_VMB+"brinkleys-christmas-market-2/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Daily Christmas market with local makers, artisan goods, handmade gifts and festive treats. The description says 16-23 December; the calendar also shows daily entries to 25 December, so check before going on 24/25 Dec.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/939708613_1152450477711123_3299247201014158679_n.webp")
+add(title="Diaz Beach Bash opening day",category="festival",start_date="2026-12-16",time="12:00-22:00",town="Mossel Bay",
+    venue="Diaz Hotel and Resort (beach tent)",venue_address="1 Beach East Boulevard, Die Voor Bay, Mossel Bay",price_from="Free entry",ticket_url="",
+    source_url=_VMB+"diaz-beach-bash-is-opening/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="The Diaz Beach Bash summer tent opens on 16 December and then runs daily from 12:00. DJs include DJ Blertsie, DJ Elster, Justin Vega, DJ Dustin, Diewies, &You, DJ Fusion, Ian Luke and Afrikaans Wil Dans. Free entry to the tent; bars inside and at Pirates Bar.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/whatsapp-image-2026-12-08-at-13.47.57.webp")
+add(title="Gourikwa Lighthouse Tour",category="nature",start_date="2026-12-18",end_date="2027-01-06",occurrences=["2026-12-18","2026-12-22","2026-12-29","2027-01-06"],
+    recurrence="18, 22 and 29 Dec and 6 Jan, 10:00-12:00",time="10:00-12:00",town="Mossel Bay",
+    venue="Gourikwa Coastal Nature Reserve",venue_address="Gourikwa Nature Reserve, Gouritsmond area",price_from="",ticket_url="",
+    source_url=_VMB+"gourikwa-lighthouse-tour/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Guided lighthouse tour in Gourikwa Coastal Nature Reserve: coastal views and the lighthouse's history. Minimum 6 people per group; use your own transport to the lighthouse. Book: 087 702 9126, WhatsApp 072 116 8074, info@gourikwa.co.za.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/gourikwa-lighthouse-tour-2026.jpg")
+add(title="Crimes and Ghosts Tour (Dias Museum)",category="arts",start_date="2026-12-18",time="18:00-20:00",town="Mossel Bay",
+    venue="Dias Museum",venue_address="1 Market Street, Mossel Bay",price_from="",ticket_url="",
+    source_url=_VMB+"crimes-and-ghosts-tour/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Evening crimes-and-ghosts walking tour starting at the Dias Museum. No further details on the listing.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/ghost-walk-11th-dec-26-south-cape-promotions.jpg")
+add(title="Diana Fouche live at iL Mazzo / Pizza e Vino (Hartenbos)",category="concert",start_date="2026-12-18",time="18:00-21:00",town="Hartenbos",
+    venue="iL Mazzo (Pizza e Vino), Hartenbos Seefront",venue_address="Hartenbos Seefront, Hartenbos",price_from="",ticket_url="",
+    source_url=_VMB+"diana-fouche-il-mazzo/",source_name="Visit Mossel Bay (tourism calendar)",notes="Live music evening.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/diana-fouche-18-december-pizza-e-vino-from-18h00-to-21h00.jpg")
+add(title="Leana Lee live at Pizza e Vino (Hartenbos)",category="concert",start_date="2026-12-19",time="18:00-21:00",town="Hartenbos",
+    venue="Pizza e Vino, Hartenbos Seefront",venue_address="156 Paardekraal Ave, Hartenbos",price_from="",ticket_url="",
+    source_url=_VMB+"leana-lee-at-pizza-e-vino/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Live music: pop, country, rock classics, Afrikaans contemporary and easy listening.",
+    _img="https://visitmosselbay.co.za/wp-content/uploads/2026/12/leanna-lee-at-pizza-e-vino-19th-dec-26.jpg")
+add(title="Oewerstraat Christmas Lights (25 years)",category="community",start_date="2026-12-07",end_date="2027-01-02",time="Daily 19:00-22:00",town="George",
+    venue="Oewerstraat, Twee Rivieren",venue_address="Oewerstraat, Twee Rivieren, George",price_from="Free entry",ticket_url="",
+    source_url="https://www.oewerstraat.co.za/",source_name="Oewerstraat Christmas (official site)",
+    alt_sources=["https://www.georgeherald.com/News/Article/Local-News/oewerstraat-se-liggies-bring-weer-kersvreugde-202612090122",_KD14],
+    notes="George's 25-year street Christmas lights tradition: about 60 homes in Oewerstraat (and this year also Spruitstraat and Skuinsstraat), lights daily 19:00-22:00, lucky draws and family fun. Official kick-off Monday 14 December (George Herald). Main beneficiary this year: NSRI.",
+    _img="https://www.oewerstraat.co.za/images/Oewerstraat_Og_2026.jpg")
+add(title="Bloukrans Road Run (16 km, Bloukrans Pass to Nature's Valley)",category="funrun",start_date="2026-12-19",time="08:30",town="Nature's Valley",
+    venue="Bloukrans Pass (Eastern Cape side, near Coldstream) to Nature's Valley",venue_address="Bloukrans Pass, R102",price_from="",
+    ticket_url="https://ticketbee.co.za/events/249115477014487040",source_url="https://ticketbee.co.za/events/249115477014487040",source_name="Ticketbee (Cape Sport Co)",alt_sources=[_KD14],
+    notes="16 km self-timed road run by Cape Sport Co: down and up Bloukrans Pass, then down Nature's Valley Pass to the finish in Nature's Valley. Registration 07:15-08:15 at the start, start 08:30, 3-hour cut-off. Roads stay open; no transport to the start.",
+    _img="https://cdn.ticketbee.co.za/262825882559717381")
+add(title="Nature's Valley Trail Challenge (7 km Salt River Loop)",category="funrun",start_date="2026-12-31",time="07:30",town="Nature's Valley",
+    venue="4th Beach, Nature's Valley",venue_address="Lagoon Drive, Nature's Valley",price_from="R150",
+    ticket_url="https://ticketbee.co.za/events/249132988162379776",source_url="https://ticketbee.co.za/events/249132988162379776",source_name="Ticketbee (Cape Sport Co)",alt_sources=[_KD14],
+    notes="Second edition: 7 km trail loop starting at 4th Beach and finishing on the grass next to Nature's Valley Trust. Briefing 07:15, start 07:30, prizegiving about 09:00. Entry R150, limited spots.",
+    _img="https://cdn.ticketbee.co.za/249126415952257029")
+add(title="Sedgefield Santa Parade",category="community",start_date="2026-12-24",time="",town="Sedgefield",venue="Sedgefield (town streets)",venue_address="",price_from="Free",ticket_url="",
+    source_url=_KD14,source_name="Knysna Diary (n2rs.com)",alt_sources=["https://www.facebook.com/events/1620378435874660/"],
+    notes="Santa and his elves (and the Grinch) parade through Sedgefield on Christmas Eve handing out sweets. Time not given on the diary listing.")
+add(title="Summer Jazz Festival (George Festival)",category="festival",start_date="2026-12-16",time="12:00-20:00",town="George",
+    venue="Kaptein Dikkop Amphitheatre, Pacaltsdorp",venue_address="Pacaltsdorp, George",price_from="",ticket_url="",
+    source_url="https://visitgeorge.co.za/event/summer-jazz-festival-festive-season/",source_name="Visit George (official tourism site)",alt_sources=[_KD14],
+    notes="Jazz performers and entertainment as part of the George Festival. Contact 073 364 0129.",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/front-jazz.jpg")
+add(title="Die Nataniël Kerskonsert – George",category="concert",start_date="2026-12-15",time="19:00",town="George",
+    venue="George Town Hall (Stadsaal)",venue_address="York Street, George",price_from="R250",
+    ticket_url="https://www.seatme.co.za/events/die-natanil-kerskonsert-george",source_url="https://www.seatme.co.za/events/die-natanil-kerskonsert-george",source_name="Seatme",
+    alt_sources=["https://nataniel.co.za/shows/","https://visitgeorge.co.za/event/die-nataniel-kerskonsert-george/"],
+    notes="Nataniël's annual Christmas concert of stories and music with Steinway pianist Charl du Plessis (Afrikaans). 90 minutes, no interval, no children under 14. General access R250.",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/903770101_1707558460739788_2975499868337843729_n.jpg")
+add(title="Christmas Day Lunch at Views Boutique Hotel & Spa",category="festive",start_date="2026-12-25",time="12:00-15:00",town="Wilderness",
+    venue="Views Boutique Hotel & Spa",venue_address="Wilderness",price_from="R995 pp",ticket_url="",
+    source_url=_VG14+"christmas-lunch-views-boutique-hotel-and-spa/",source_name="Visit George (festive deals)",
+    notes="Four-course Christmas Day lunch with a harvest table, starters, a choice of mains and festive desserts, overlooking the Wilderness coast. R995 per adult, R498 children under 12, children 3 and under free.",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/Untitled-Design-25-1.jpg")
+add(title="Christmas Harvest Table Lunch at Oubaai Hotel Golf & Spa",category="festive",start_date="2026-12-25",time="11:30",town="George",
+    venue="The Ballroom, Oubaai Hotel Golf & Spa",venue_address="Oubaai, Herolds Bay, George",price_from="R630 pp",ticket_url="",
+    source_url=_VG14+"christmas-lunch-oubaai/",source_name="Visit George (festive deals)",
+    notes="Festive harvest-table lunch with roasts, seasonal sides and Christmas desserts in The Ballroom. R630 per adult, R350 per child (4-12).",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/Untitled-Design-23-1.jpg")
+add(title="Christmas Day Lunch at Premier Express Inn George",category="festive",start_date="2026-12-25",time="",town="George",
+    venue="Premier Express Inn George",venue_address="George",price_from="",ticket_url="",
+    source_url=_VG14+"christmas-lunch-premier-express-inn/",source_name="Visit George (festive deals)",
+    notes="Festive Christmas Day lunch. Time and price not given on the listing; contact the hotel.",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/Untitled-Design-29-1.jpg")
+add(title="Hope Family Christmas services",category="community",start_date="2026-12-24",end_date="2026-12-25",occurrences=["2026-12-24","2026-12-25"],
+    recurrence="24 Dec 18:00; 25 Dec 08:00, 09:15 and 10:30",time="24 Dec 18:00; 25 Dec 08:00 | 09:15 | 10:30",price_from="Free",ticket_url="",
+    source_url="https://hopefamily.org/christmas-at-hf/",source_name="Hope Family / Hope Church George (official site)",alt_sources=[HOPE],
+    notes="Christmas Eve and Christmas Day services at Hope Church George: worship, a Gospel message, photo booths, sweet treats and Christmas inflatables. Holiday Sunday services are at 09:00, 10:30 and 18:00 from 13 Dec 2026 to 3 Jan 2027.",
+    _img="https://hopefamily.org/wp-content/uploads/2026/12/Christmas-Services-01.jpg",**HOPE_VEN)
+add(title="Hoekwil Half-Marathon (21.1 / 10 / 3 km)",category="funrun",start_date="2027-05-08",time="08:00",town="Hoekwil",
+    venue="NG Church Hoekwil",venue_address="Hoekwil",price_from="",ticket_url="",
+    source_url="https://runningcalendar.co.za/events/hoekwil-road-race",source_name="RunningCalendar.co.za",
+    notes="Half marathon, 10 km and 3 km from NG Church Hoekwil. Half-marathon cut-off 11:30. Entry fees and online entries for 2027 not published yet (14 Dec 2026).")
+add(title="Versus Vibe Run (21.1 km & 10 km)",category="funrun",start_date="2027-02-27",time="06:00",town="Stellenbosch",
+    venue="Blaauwklippen Wine Estate",venue_address="Blaauwklippen, Stellenbosch",price_from="",ticket_url="",
+    source_url="https://runningcalendar.co.za/events/versus-vibe-run",source_name="RunningCalendar.co.za",
+    notes="10 km road race (06:00) and half marathon (06:30) at Blaauwklippen. Online entries open; fees TBC.")
+# Venture Butik guided hikes and Jakhals Events (Entry Ninja; times converted from UTC to SAST)
+_VB="Guided outing by Venture Butik (Entry Ninja). "
+for _id,_t,_d,_tm,_town,_ven,_adr,_p,_la,_lo,_n in [
+ ("85009","Herolds Bay Nature Reserve Meander (guided hike)","2026-12-15","08:00-11:30","George","Heroldsbaai Kafee","109 Skimmelkrans Ln, Herolds Bay","R150",-34.053296,22.3909009,"Herolds Bay meander."),
+ ("84958","Botanical Garden to The Cross night hike (8 km)","2026-12-16","17:30-21:00","George","Garden Route Botanical Garden","49 Caledon St, Campher's Drift, George","R150",-33.9478922,22.4636867,"The Cross, Sungazer 8 km night hike and picnic."),
+ ("84959","Beach to Touws 9 km Hike & Row","2026-12-17","08:00-12:00","Wilderness","Fairy Knowe","1 Dumbleton Cres, Wilderness","R450",-33.9941523,22.6013897,"Hike and row on the Touws River."),
+ ("84960","Pepsi Pools swim & picnic (guided walk)","2026-12-18","09:00-12:00","George","Saasveld","Saasveld, George","R100",-33.95,22.533333,"Walk to the Pepsi Pools for a swim and picnic."),
+ ("84961","Bloudam Adventure & pancakes (guided hike)","2026-12-19","08:00-11:30","George","Old Toll House, Montagu Pass","Malgaekraal farm, N9, George","R150",-33.9186974,22.4165002,"Bloudam adventure with pancakes."),
+ ("85010","Chronicles of Narnia: Beyond the Hidden Valley (guided hike)","2026-12-21","07:00-12:30","George","Trail Kiosk @ Ground Zero","Van Riebeek Gardens, Heatherlands, George","R195",-33.9468783,22.4572772,"Themed forest hike."),
+ ("84956","Outeniqua Game Farm Hike & Kloofing","2026-12-22","08:00-12:00","Mossel Bay","Outeniqua Game Farm","R328, Ruiterbos, Mossel Bay","R180",-33.9947301,22.053228,"Hike and kloofing at Outeniqua Game Farm."),
+ ("85011","Vicbay to Leentjiesklip guided hike (8 km)","2026-12-23","08:00-11:30","Wilderness","Victoria Bay","Victoria Bay","R150",-34.0041652,22.5474776,"Vicbay to Leentjiesklip along the coast."),
+ ("85012","Loeriebos 10 km Forest Hike","2026-12-24","08:00-12:00","George","Trail Kiosk @ Ground Zero","Van Riebeek Gardens, Heatherlands, George","R150",-33.9468783,22.4572772,"10 km forest hike."),
+ ("84951","Monkey Swings 8 km Hike","2026-12-26","08:00-12:00","George","Trail Kiosk @ Ground Zero","Van Riebeek Gardens, Heatherlands, George","R150",-33.9468783,22.4572772,"8 km hike."),
+]:
+    add(title=_t,category="nature",start_date=_d,time=_tm,town=_town,venue=_ven,venue_address=_adr,price_from=_p,ticket_url=_EN+_id,source_url=_EN+_id,source_name="Entry Ninja",
+        notes=_VB+_n,lat=_la,lng=_lo,geo_source="event page")
+add(title="Jakhals MTB & Trail Run Challenge",category="funrun",start_date="2027-01-30",time="07:00",town="George",
+    venue="ArendsRus Country Lodge",venue_address="Geelhoutboom, George",price_from="R50",ticket_url=_EN+"85008",source_url=_EN+"85008",source_name="Entry Ninja",
+    notes="MTB and trail run on routes around Jonkersberg and Geelhoutboom, George (Jakhals Events). From R50 on Entry Ninja.",
+    lat=-33.934456,lng=22.326404,geo_source="event page")
