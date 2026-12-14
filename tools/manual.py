@@ -2766,3 +2766,7 @@ add(title="Jakhals MTB & Trail Run Challenge",category="funrun",start_date="2027
     venue="ArendsRus Country Lodge",venue_address="Geelhoutboom, George",price_from="R50",ticket_url=_EN+"85008",source_url=_EN+"85008",source_name="Entry Ninja",
     notes="MTB and trail run on routes around Jonkersberg and Geelhoutboom, George (Jakhals Events). From R50 on Entry Ninja.",
     lat=-33.934456,lng=22.326404,geo_source="event page")
+add(title="RaDiAte (live music, drum circle & DJs)",category="music",start_date="2027-02-06",time="16:30",town="Knysna",
+    venue="The Node Knysna",venue_address="28 Main Road, Knysna",price_from="",ticket_url="https://www.quicket.co.za/events/404003-radiate/",
+    source_url="https://www.quicket.co.za/events/404003-radiate/",source_name="Quicket",
+    notes="Evening under the milkwood trees: cacao ceremony and drum circle, live bands (Davide Shamanzi, Cami Scoundrel, Siliolbe, Wiseman & Sons, Mamma Fire Key), then DJs. Date moved to 6 Feb 2027.")
