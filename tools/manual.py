@@ -2770,3 +2770,10 @@ add(title="RaDiAte (live music, drum circle & DJs)",category="music",start_date=
     venue="The Node Knysna",venue_address="28 Main Road, Knysna",price_from="",ticket_url="https://www.quicket.co.za/events/404003-radiate/",
     source_url="https://www.quicket.co.za/events/404003-radiate/",source_name="Quicket",
     notes="Evening under the milkwood trees: cacao ceremony and drum circle, live bands (Davide Shamanzi, Cami Scoundrel, Siliolbe, Wiseman & Sons, Mamma Fire Key), then DJs. Date moved to 6 Feb 2027.")
+
+# Featherbed Co. (Knysna): Nashville & Nukes evening, verified 19 Dec 2026 on Quicket and featherbed.co.za
+add(title="Roan Ash / DJ Nukes",category="concert",start_date="2026-12-19",time="17:00 (check-in 16:30)",town="Knysna",
+    venue="Featherbed Nature Reserve",venue_address="Boat departs Cruise Cafe, 1 Remembrance Avenue, Knysna",price_from="R750",ticket_url="https://www.quicket.co.za/events/409610-roan-ash-dj-nukes/",
+    source_url="https://www.quicket.co.za/events/409610-roan-ash-dj-nukes/",source_name="Quicket",alt_sources=["https://www.featherbed.co.za/","https://www.quicket.co.za/organisers/99909-featherbed"],
+    notes="Live music by Roan Ash, then DJ Nukes, at the reserve (boat access only). R750 per person includes the return Paddle Cruiser cruise and a burger, fish & chips or chicken prego roll. Boat leaves the Cruise Cafe at 17:00 sharp (check in 16:30). Return boats from Featherbed at 21:30 and 23:00 per Quicket (featherbed.co.za says 21:00 and 22:30; confirm when booking). Bookings: gm@featherbed.co.za or Quicket.")
+

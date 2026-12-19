@@ -172,6 +172,7 @@ CHECKS=[
  ("Open Plan Pictures (Garden Route outdoor & indoor cinema)","Plettenberg Bay","19 Nov 2026: Bakgat at the Blue Shed (20 Nov) and Secret Life of Pets at Old Nick (28 Nov) added from Quicket / Visit Mossel Bay."),
  ("Blackwaters River Lodge & Mashie Golf Course","Knysna","19 Nov 2026: events section still shows 2025 packages only; no 2026 Goukamma carols published."),
  ("Nature's Valley Trust","Nature's Valley","19 Nov 2026: no 2026 carol service found on the Trust's site or events page."),
+ ("Featherbed Nature Reserve","Knysna","19 Dec 2026: Quicket organiser page and featherbed.co.za list only one dated event (Nashville & Nukes, 19 Dec, R750), already listed. Beach Bar opens on weekends in summer with a resident DJ but no dated 2027 programme; check featherbed.co.za and Quicket organiser 99909 again."),
 ]
 
 for n,t,note in CHECKS:
