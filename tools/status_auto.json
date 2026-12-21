@@ -1,16 +1,4 @@
 {
- "2026-12-19-secret-sunrise-jolly-holiday-shake-up-silent-headp": [
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/402991-secret-sunrise-jolly-holiday-shake-up/"
-  ]
- ],
- "2026-12-19-meerkat-petra": [
-  [
-   "cancelled",
-   "page text: 'This event has been cancelled' @ https://itickets.co.za/events/486591"
-  ]
- ],
  "2026-12-22-tillie-mathilda-amanda-strydom-je-ani-swiegelaar": [
   [
    "cancelled",
@@ -35,82 +23,24 @@
    "title/notes"
   ]
  ],
- "2026-12-15-dinner-for-one-a-christmas-performance-at-the-cape": [
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/405896-dinner-for-one-a-christmas-performance-at-the-cape-town-club/"
-  ]
- ],
- "2026-12-15-neon-dreams-live-at-triggerfish-brewing-2026": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/402480-neon-dreams-live-at-triggerfish-brewing-2026/#tickets"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/402480-neon-dreams-live-at-triggerfish-brewing-2026/"
-  ]
- ],
- "2026-12-15-binday-extravaganza": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/409998-binday-extravaganza/"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/409998-binday-extravaganza/#tickets"
-  ]
- ],
- "2026-12-16-wwg-summer-festival": [
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/#tickets"
-  ],
-  [
-   "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/404067-wwg-summer-festival/"
-  ]
- ],
- "2026-12-16-that-70-s-band-greatest-hits": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/#tickets"
-  ],
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/397611-that-70s-band-greatest-hits/"
-  ]
- ],
- "2026-12-20-sunset-sweatshop-heroes-live": [
-  [
-   "cancelled",
-   "page text: 'This event has been cancelled' @ https://itickets.co.za/events/487501"
-  ]
- ],
- "2026-12-20-comedian-schalk-bezuidenhout-at-st-francis-links": [
-  [
-   "sold out",
-   "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/392817-comedian-schalk-bezuidenhout/"
-  ]
- ],
  "2026-12-27-azio-clutch-live-at-infusion-rondebosch": [
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/371744-azio-clutch-live-at-infusion-rondebosch/#tickets"
+   "schema eventStatus @ https://www.quicket.co.za/events/371744-azio-clutch-live-at-infusion-rondebosch/"
   ],
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/371744-azio-clutch-live-at-infusion-rondebosch/"
+   "schema eventStatus @ https://www.quicket.co.za/events/371744-azio-clutch-live-at-infusion-rondebosch/#tickets"
   ]
  ],
  "2026-12-30-the-voice-of-africa-a-celebration-of-miriam-makeba": [
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/388086-the-voice-of-africa-a-celebration-of-miriam-makeba-presented-by-thandeka-dladla/"
+   "schema eventStatus @ https://www.quicket.co.za/events/388086-the-voice-of-africa-a-celebration-of-miriam-makeba-presented-by-thandeka-dladla/#tickets"
   ],
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/388086-the-voice-of-africa-a-celebration-of-miriam-makeba-presented-by-thandeka-dladla/#tickets"
+   "schema eventStatus @ https://www.quicket.co.za/events/388086-the-voice-of-africa-a-celebration-of-miriam-makeba-presented-by-thandeka-dladla/"
   ]
  ],
  "2026-12-30-arno-carstens-african-sunrise-at-sandbaai-saal-her": [
@@ -128,11 +58,11 @@
  "2027-01-30-jazz-meets-amahubo": [
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/391256-jazz-meets-amahubo/"
+   "schema eventStatus @ https://www.quicket.co.za/events/391256-jazz-meets-amahubo/#tickets"
   ],
   [
    "cancelled",
-   "schema eventStatus @ https://www.quicket.co.za/events/391256-jazz-meets-amahubo/#tickets"
+   "schema eventStatus @ https://www.quicket.co.za/events/391256-jazz-meets-amahubo/"
   ]
  ],
  "2027-02-11-up-the-creek-music-festival-2027": [
@@ -149,6 +79,12 @@
   [
    "sold out",
    "all ticket types SoldOut (schema) @ https://www.quicket.co.za/events/411627-the-local-jol/#tickets"
+  ]
+ ],
+ "2027-07-03-soul-sisters-2027-canceled": [
+  [
+   "cancelled",
+   "title/notes"
   ]
  ]
 }

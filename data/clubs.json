@@ -15,7 +15,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "fancourt-ac",
@@ -33,7 +33,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "gtr",
@@ -53,7 +53,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 3,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "maverick-swd",
@@ -75,7 +75,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "nedbank-rc-swd",
@@ -96,7 +96,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "outeniqua-harriers",
@@ -116,8 +116,8 @@
   "logo_source": null,
   "region": "Garden Route",
   "garden_route": true,
-  "events": 4,
-  "checked": "2026-12-14"
+  "events": 3,
+  "checked": "2026-12-21"
  },
  {
   "id": "rainbow-ac",
@@ -137,7 +137,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "runwalk-for-life-george",
@@ -154,8 +154,8 @@
   "logo_source": "https://runwalkforlife.co.za/wp-content/uploads/2026/09/RWFL-Logo-man.png",
   "region": "Garden Route",
   "garden_route": true,
-  "events": 1,
-  "checked": "2026-12-14"
+  "events": 0,
+  "checked": "2026-12-21"
  },
  {
   "id": "thembalethu-wellness",
@@ -173,7 +173,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "hartenbos-drawwers",
@@ -192,8 +192,8 @@
   "logo_source": "https://media.runningcalendar.co.za/6079/Zn8EsOb8s9kSq5woDRdMS2mYlNuPkhET2d2QtgCb.webp",
   "region": "Mossel Bay",
   "garden_route": true,
-  "events": 4,
-  "checked": "2026-12-14"
+  "events": 3,
+  "checked": "2026-12-21"
  },
  {
   "id": "knysna-marathon-club",
@@ -212,8 +212,8 @@
   "logo_source": "https://knysnamarathonclub.co.za/wp-content/uploads/2026/07/cropped-Site-Icon-White-270x270.png",
   "region": "Garden Route",
   "garden_route": true,
-  "events": 2,
-  "checked": "2026-12-14"
+  "events": 1,
+  "checked": "2026-12-21"
  },
  {
   "id": "32gi-swd",
@@ -234,7 +234,7 @@
   "region": "Mossel Bay",
   "garden_route": true,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "mossel-bay-harriers",
@@ -252,7 +252,7 @@
   "region": "Mossel Bay",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "petrosa-rc",
@@ -273,7 +273,7 @@
   "region": "Mossel Bay",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "military-sc-oudtshoorn",
@@ -293,7 +293,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "kurland-athletics",
@@ -311,7 +311,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "plett-ac",
@@ -332,7 +332,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "sedgefield-striders",
@@ -352,7 +352,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "cape-multisport-eden",
@@ -372,7 +372,7 @@
   "region": "Garden Route",
   "garden_route": true,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "celtic-harriers",
@@ -392,7 +392,7 @@
   "region": "Cape Town",
   "garden_route": false,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "central-athletics",
@@ -409,8 +409,8 @@
   "logo_source": "https://www.centralathletics.co.za/wp-content/uploads/2015/09/cropped-Central-White-Logo-270x270.jpg",
   "region": "Cape Town",
   "garden_route": false,
-  "events": 1,
-  "checked": "2026-12-14"
+  "events": 0,
+  "checked": "2026-12-21"
  },
  {
   "id": "edgemead-runners",
@@ -430,7 +430,7 @@
   "region": "Cape Town",
   "garden_route": false,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "jbay-striders",
@@ -448,7 +448,7 @@
   "region": "Kouga/Jeffreys Bay",
   "garden_route": false,
   "events": 1,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  },
  {
   "id": "langeberg-ac",
@@ -468,6 +468,6 @@
   "region": "Overberg",
   "garden_route": false,
   "events": 0,
-  "checked": "2026-12-14"
+  "checked": "2026-12-21"
  }
 ]

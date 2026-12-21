@@ -2777,3 +2777,111 @@ add(title="Roan Ash / DJ Nukes",category="concert",start_date="2026-12-19",time=
     source_url="https://www.quicket.co.za/events/409610-roan-ash-dj-nukes/",source_name="Quicket",alt_sources=["https://www.featherbed.co.za/","https://www.quicket.co.za/organisers/99909-featherbed"],
     notes="Live music by Roan Ash, then DJ Nukes, at the reserve (boat access only). R750 per person includes the return Paddle Cruiser cruise and a burger, fish & chips or chicken prego roll. Boat leaves the Cruise Cafe at 17:00 sharp (check in 16:30). Return boats from Featherbed at 21:30 and 23:00 per Quicket (featherbed.co.za says 21:00 and 22:30; confirm when booking). Bookings: gm@featherbed.co.za or Quicket.")
 
+
+# ---- Weekly refresh 21 Dec 2026 ----
+_NVTCAL="https://calendar.google.com/calendar/embed?src=c_0c8eed51fe165d69df5a9ca70bb1f5d1d13a7e4c9f6d50aa19428ef35cdd6aba%40group.calendar.google.com&ctz=Africa%2FJohannesburg"
+_NVT="https://nvt.org.za/"
+# Visit Mossel Bay
+add(title="Nag Mark @ Hart and Bosch Village (Christmas market)",category="market",start_date="2026-12-21",time="16:00-21:00",town="Hartenbos",
+    venue="Hart & Bosch Village",venue_address="R102, Hartenbos",price_from="",ticket_url="",source_url="https://visitmosselbay.co.za/event/nag-mark-hart-and-bosch-village/",
+    source_name="Visit Mossel Bay (tourism calendar)",notes="Christmas night market at Hart & Bosch Village: stalls and the Big White Tent gift market, snake handlers, merry-go-round, The PlayHaus, live music by Schwabie, food and drinks at Glenhoff Brauhaus. Everything stays open until 21:00.",
+    lat=-34.1126,lng=22.1062,geo_source="parkrun event map")
+add(title="Francois Bouwer @ iL Mazzo (Christmas Eve)",category="concert",start_date="2026-12-24",time="",town="Hartenbos",
+    venue="iL Mazzo (Pizza e Vino), Hartenbos Seefront",venue_address="Hartenbos Seefront, Hartenbos",price_from="",ticket_url="",
+    source_url="https://visitmosselbay.co.za/event/francois-bouwer-il-mazzo/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Live entertainment by Francois Bouwer at iL Mazzo Cocktail Bar on Christmas Eve. The listing's time (00:00-15:00) does not match its description of an evening of live entertainment, so the time is left blank; confirm with the venue (044 333 0203).",
+    lat=-34.126826,lng=22.117948,geo_source="nominatim")
+add(title="Klein-Brakrivier Beach Cleanup",category="community",start_date="2026-12-27",time="07:30",town="Klein Brak",
+    venue="Klein-Brakrivier Beach",venue_address="Klein-Brakrivier Beach, Klein Brak",price_from="",ticket_url="",
+    source_url="https://visitmosselbay.co.za/event/klein-brakrivier-beach-cleanup/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="Community beach cleanup organised with the Junior Town Council and Midbrak Conservancy. Bags provided; bring a hat, sunscreen and comfortable clothing. Contact Rika, 076 903 7578.")
+add(title="Dylan and Dave at iL Mazzo",category="concert",start_date="2027-01-01",time="17:00-20:00",town="Hartenbos",
+    venue="iL Mazzo (Pizza e Vino), Hartenbos Seefront",venue_address="Hartenbos Seefront, Hartenbos",price_from="",ticket_url="",
+    source_url="https://visitmosselbay.co.za/event/dylan-and-dave-at-il-mazzo/",source_name="Visit Mossel Bay (tourism calendar)",
+    notes="New Year's Day live music with two performers, Dylan and Dave, at iL Mazzo Cocktail Bar, Hartenbos seefront.",
+    lat=-34.126826,lng=22.117948,geo_source="nominatim")
+# Visit George / toodoo
+add(title="The Christmas Runaway Bride (festive walk & run)",category="community",start_date="2026-12-22",time="Gathering 19:00, run starts 20:00",town="George",
+    venue="St Paul's Street, George",venue_address="St Paul's Street, George",price_from="Free",ticket_url="",
+    source_url="https://visitgeorge.co.za/event/the-christmas-runaway-bride/",source_name="Visit George",
+    alt_sources=["https://www.toodoo.co.za/the-christmas-runaway-bride-at-st-paul-street/"],
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/933121276_1776440097825639_3572763687699806518_n.jpg",
+    notes="Festive community walk and run, part of the Oewerstraat Christmas celebrations: dress in wedding attire. Route under 1 km from St Paul Street along Spruit Street to Oewer Street. No entry fee; donations to Borchards Paws.")
+add(title="Pollocks at Wilderness Christmas Day (live music & festive dining)",category="festive",start_date="2026-12-25",time="Live music 11:30-14:30",town="Wilderness",
+    venue="Pollocks at Wilderness, Milkwood Village",venue_address="Milkwood Village, Wilderness",price_from="",ticket_url="",
+    source_url="https://visitgeorge.co.za/event/pollocks-at-wilderness-christmas-day/",source_name="Visit George",
+    _img="https://visitgeorge.co.za/wp-content/uploads/2026/12/popop.jpg",
+    notes="Christmas Day celebration at Pollocks, Milkwood Village, Wilderness, with live music by Christo from 11:30 to 14:30. The restaurant is open 09:00-23:00 with its normal menu; kitchen service 09:00-15:00. Bookings: 044 877 0481.",
+    lat=-33.99406,lng=22.573537,geo_source="nominatim")
+add(title="New Year's Eve at Vineam Castle (Great Gatsby dinner)",category="festive",start_date="2026-12-31",time="18:00-01:00",town="George",
+    venue="Vineam Castle",venue_address="Vineam Castle, George",price_from="R1750 per adult",ticket_url="",
+    source_url="https://www.toodoo.co.za/new-years-eve-at-vineam-castle/",source_name="toodoo.co.za",
+    _img="https://www.toodoo.co.za/wp-content/uploads/2026/12/936735128_122162528907206744_3880194918280111658_n.jpg",
+    notes="Adults-only Great Gatsby / Roaring Twenties New Year's Eve: welcome drink, 5-course dinner, DJ and live entertainment, a gift and a midnight celebration.")
+# Visit Knysna
+add(title="Portland Country Estate Art Exhibition",category="arts",start_date="2026-12-15",end_date="2027-01-05",time="10:00",town="Knysna",
+    venue="Portland Manor",venue_address="Portland Manor, Rheenendal Road, Knysna",price_from="Free",ticket_url="",
+    source_url="https://www.visitknysna.co.za/whats-on/events/portland-country-estate-art-exhibition/",source_name="Visit Knysna",
+    _img="https://www.visitknysna.co.za/wp-content/uploads/2026/12/Portland-Country-Estate-Art-Exhibition.jpg",
+    notes="Summer exhibition of works by 10 established artists at Portland Country Estate, with art workshops and family activities; on-site restaurant. Free entry, child-friendly. Portland Manor: 067 314 2127.",
+    lat=-33.96127,lng=22.988745,geo_source="event page")
+# Island Cafe Christmas Eve dinner (AllEvents, organised by Island Cafe Knysna)
+add(title="Christmas Eve Dinner at Island Cafe (The Turbine Hotel & Spa)",category="festive",start_date="2026-12-24",time="18:30",town="Knysna",
+    venue="Island Cafe, The Turbine Boutique Hotel & Spa",venue_address="The Turbine Boutique Hotel and Spa, Knysna",price_from="",ticket_url="",
+    source_url="https://allevents.in/knysna/christmas-eve-dinner/200031005941754",source_name="AllEvents (Island Cafe Knysna)",
+    _img="https://cdn-az.allevents.in/events5/banners/d028e07076162abcde996fdb403d96c6f0662b4036d0b7f7b0e8d5d488cff330-rimg-w1200-h1695-dc383868-gmir?v=1794182694",
+    notes="Christmas Eve dinner: mezze plate, choice of starter and main course, and a Christmas dessert plate. Bookings essential, seating limited: 044 050 3500.",
+    lat=-34.048821,lng=23.048836,geo_source="event page")
+# Nature's Valley Trust (nvt.org.za and its public events calendar)
+add(title="NVT Fynbos Flower Safari",category="nature",start_date="2026-12-21",time="08:00-10:00",town="Nature's Valley",
+    venue="R102 Picnic Site (Salt River Trail)",venue_address="R102, Nature's Valley",price_from="",ticket_url="",
+    source_url=_NVT,source_name="Nature's Valley Trust",alt_sources=[_NVTCAL],notes="Guided fynbos flower outing by the Nature's Valley Trust; meet at the R102 Picnic Site on the Salt River Trail.")
+add(title="NVT Conservation Quiz Night (family teams)",category="quiz",start_date="2026-12-22",time="16:00-18:00",town="Nature's Valley",
+    venue="Phyl Martin Park",venue_address="Phyl Martin Park, Nature's Valley",price_from="",ticket_url="",
+    source_url=_NVT,source_name="Nature's Valley Trust",alt_sources=[_NVTCAL],notes="Conservation quiz night where family teams compete, hosted by the Nature's Valley Trust at Phyl Martin Park.",
+    lat=-33.978848,lng=23.563098,geo_source="nominatim")
+add(title="Christmas Carols @ Syndicate Lawn (Nature's Valley)",category="community",start_date="2026-12-23",time="20:00-21:00",town="Nature's Valley",
+    venue="Syndicate Lawn",venue_address="Syndicate Lawn, Nature's Valley",price_from="",ticket_url="",
+    source_url=_NVTCAL,source_name="Nature's Valley Trust events calendar",alt_sources=[_NVT],
+    notes="Christmas carol gathering on the Syndicate Lawn, Nature's Valley, listed on the Nature's Valley Trust public events calendar (linked from nvt.org.za).",
+    lat=-33.980798,lng=23.560717,geo_source="nominatim")
+add(title="Father Christmas @ Syndicate Lawn (Nature's Valley)",category="community",start_date="2026-12-24",time="18:00-20:00",town="Nature's Valley",
+    venue="Syndicate Lawn",venue_address="Syndicate Lawn, Nature's Valley",price_from="",ticket_url="",
+    source_url=_NVTCAL,source_name="Nature's Valley Trust events calendar",alt_sources=[_NVT],
+    notes="Father Christmas visit on the Syndicate Lawn, Nature's Valley, on Christmas Eve, listed on the Nature's Valley Trust public events calendar (linked from nvt.org.za).",
+    lat=-33.980798,lng=23.560717,geo_source="nominatim")
+# Venture Butik guided hikes (Entry Ninja)
+_VB="Guided outing by Venture Butik (Entry Ninja). "
+add(title="Tierkop Hut & Cave Expedition (guided hike, 12.5 km)",category="nature",start_date="2026-12-29",time="08:00 (meet 07:45)",town="George",
+    venue="Tolbos Building, Saasveld Campus, Nelson Mandela University",venue_address="Saasveld, George",price_from="R150",ticket_url=_EN+"85040-tierkop-cave",source_url=_EN+"85040-tierkop-cave",source_name="Entry Ninja",
+    notes=_VB+"Family hiking holiday club: about 12.5 km in the Saasveld mountains to the Tierkop hut and cave, starting and finishing at the Tolbos building, Saasveld. Entry Ninja lists the venue as Madiba Drive, George.",
+    lat=-33.968305,lng=22.493237,geo_source="event page",_img="https://d1zwi51l39apzt.cloudfront.net/uploads/event-image/85040/103373/conversions/746734-card.png")
+add(title="Camferskloof Neck Hike (guided hike, 5.5 km)",category="nature",start_date="2026-12-30",time="08:00 (meet 07:45)",town="George",
+    venue="Sputnik, Camferskloof Neck, Outeniqua Pass",venue_address="Camferskloof Neck, Outeniqua Pass, George",price_from="R150",ticket_url=_EN+"85052-camferskloof",source_url=_EN+"85052-camferskloof",source_name="Entry Ninja",
+    notes=_VB+"5.5 km hike through the Camferskloof mountains and ravines, about 5 km up the Outeniqua Pass; estimated 3.5-4 hours, 355 m elevation gain.",
+    lat=-33.881466,lng=22.399369,geo_source="event page",_img="https://d1zwi51l39apzt.cloudfront.net/uploads/event-image/80992/103355/conversions/744389-card.png")
+add(title="Arch Dam 5 km Hike, Swim & Picnic",category="nature",start_date="2026-12-31",time="08:00 (meet from 07:45)",town="George",
+    venue="Trail Kiosk @ Ground Zero",venue_address="Van Riebeek Gardens, Heatherlands, George",price_from="R100",ticket_url=_EN+"85056-arch-dam",source_url=_EN+"85056-arch-dam",source_name="Entry Ninja",
+    notes=_VB+"5 km hike up to the historic Westkloof Arch Dam (built 1925, George's first modern reservoir) below the railway tunnel, with a swim and picnic at the dam.",
+    lat=-33.946878,lng=22.457277,geo_source="event page",_img="https://d1zwi51l39apzt.cloudfront.net/uploads/event-image/85056/103380/conversions/746893-card.png")
+add(title="Knysna Bull 2027 (3-day MTB stage race, 200 km)",category="sport",start_date="2027-05-06",end_date="2027-05-08",time="",town="Knysna",
+    venue="Knysna Waterfront",venue_address="21 Waterfront Dr, Knysna Central, Knysna, 6570",price_from="",ticket_url=_EN+"85053-knysna-bull",source_url=_EN+"85053-knysna-bull",source_name="Entry Ninja",
+    notes="Three-day, 200 km mountain-bike stage race through Knysna's forest, plantations and coastal ridges, every stage finishing at the Knysna Waterfront: Stage 1 Patriarch 70 km, Stage 2 Matriarch 70 km, Stage 3 Calf 60 km. Solo, team of 2 and e-bike entries; field limited to 300 riders. Organised by Eleveight Experiences and Events. Entry Ninja showed online entries as closed when checked on 21 Dec 2026.",
+    lat=-34.040623,lng=23.04503,geo_source="event page")
+# Howler: WLDR trail run
+add(title="Stinkhoutkloof trail run 2027",category="funrun",start_date="2027-01-30",time="Check-in 07:15, start 08:00",town="Nature's Valley",
+    venue="Covie Church, Nature's Valley",venue_address="Covie, Nature's Valley",price_from="R480",ticket_url="https://wldr.howler.co.za/stinkhoutkloof2027",source_url="https://wldr.howler.co.za/stinkhoutkloof2027",source_name="Howler",
+    notes="WLDR forest trail run near Nature's Valley and Covie, starting and finishing at the Covie Church. Ages 16 and older; parking at the start/finish.",
+    _img="https://d1as2iufift1z3.cloudfront.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM5NDk1LCJwdXIiOiJibG9iX2lkIn19--8a1e6412f1b868931b87b08cc3426e42af422d35/Stinkhoutkloof%202027%20%231.JPG")
+# Quicket listing whose venue field points to the wrong beach: Grease at Hobie Beach, Plett
+add(title="Movies At The Beach presents Grease @ Hobie Beach, Plettenberg Bay",category="film",start_date="2027-01-09",time="20:00 (doors 18:30)",town="Plettenberg Bay",
+    venue="Hobie Beach",venue_address="Meeding Street, Hobie Beach, Plettenberg Bay",price_from="R100",ticket_url="https://www.quicket.co.za/events/413188-movies-at-the-beach-presents-grease-hobie-beach-pletteneberg-bay/#tickets",
+    source_url="https://www.quicket.co.za/events/413188-movies-at-the-beach-presents-grease-hobie-beach-pletteneberg-bay/",source_name="Quicket",
+    notes="Movies at the Beach: outdoor screening of Grease on Hobie Beach, Plettenberg Bay, Saturday 9 January 2027 (Open Plan Pictures). General admission R100 (R120 at the door), VIP R350. Quicket's venue field says Santos Beach, Mossel Bay, but the title, description and event details say Hobie Beach, Plettenberg Bay.",
+    lat=-34.05696,lng=23.378124,geo_source="event page",
+    _img="https://images.quicket.co.za/1039235_0.jpeg")
+# My Stilbaai
+add(title="Jo Black LIVE @ Barefoot Market",category="concert",start_date="2026-12-21",time="18:30",town="Still Bay",
+    venue="Barefoot Market Stilbaai",venue_address="GK & Waterblom Drive, along the Goukou River, Stilbaai West",price_from="R250 (kids R120)",ticket_url="",
+    source_url="https://mystilbaai.co.za/events/",source_name="My Stilbaai events",notes="Jo Black live at the Barefoot Market, Stilbaai West. Tickets: 082 971 6507.",
+    lat=-34.344196,lng=21.38359,geo_source="venue (as other Barefoot Market listings)")

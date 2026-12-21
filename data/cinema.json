@@ -1,8 +1,8 @@
 {
  "source": "https://www.sterkinekor.com",
  "source_note": "Ster-Kinekor website (sterkinekor.com), Garden Route Mall programme",
- "fetched_at": "2026-12-14 08:16",
- "fetched_date": "2026-12-14",
+ "fetched_at": "2026-12-21 08:34",
+ "fetched_date": "2026-12-21",
  "cinema": {
   "name": "Ster-Kinekor Garden Route Mall",
   "town": "George",
@@ -12,67 +12,6 @@
   "location_id": 26
  },
  "now_showing": [
-  {
-   "id": 820,
-   "title": "Above the Below",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/above-the-below/820",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/poster/67d72ff1-ce5e-4dfa-bf61-a2a92d1d4eb9.jpg?optimizer=image&width=342",
-   "release_date": "2026-12-04",
-   "date_label": "",
-   "age_rating": "No Under 13's - L V",
-   "age": 13,
-   "runtime": "1h 26m",
-   "genres": [
-    "thriller",
-    "sci fi"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/V4XveGCO_lM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/above-the-below-820/backdrop/e61852a1-5d42-44cf-8ee9-0f59ca177aa9.jpg?optimizer=image&width=1200",
-   "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
-   "director": "",
-   "cast": [
-    "Idris Elba",
-    "Caitlin FitzGerald",
-    "Hero Fiennes Tiffin"
-   ],
-   "language": "English",
-   "country": "United Kingdom, United States",
-   "imdb_id": "tt29634374",
-   "tmdb_id": "1198746",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 783,
-   "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/andre-rieus-2026-christmas-concert-let-it-snow/783",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/poster/bfb99f77-239a-4c12-9757-c09e86b32d90.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-05",
-   "date_label": "",
-   "age_rating": "Parental guidance for 10 - 12",
-   "age": 12,
-   "runtime": "2h 45m",
-   "genres": [
-    "concert"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/DyKUSEnQapc",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-783/backdrop/a96f2b78-11f9-4842-8aab-98973c64ac57.jpeg?optimizer=image&width=1200",
-   "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow. This heartwarming festive spectacular, filled with beloved Christmas classics, enchanting waltzes, and magical surprises, will leave you smiling long after the final encore.\n\nJoined by his world-famous Johann Strauss Orchestra, exceptional sopranos, and a powerful 120-voice male choir, André brings the spirit of Christmas to life in an unforgettable musical event. Overflowing with music, laughter, and holiday cheer, this concert is perfect for the whole family.\n\nWhether you're surrounded by snow or simply dreaming of it, experience the magic of Christmas on the big screen with those you love. Wrap up your year with Let It Snow – only in cinemas!",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
   {
    "id": 803,
    "title": "Angry Birds Movie 3, The",
@@ -262,39 +201,11 @@
    ]
   },
   {
-   "id": 781,
-   "title": "Do You Remember",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/do-you-remember/781",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/do-you-remember-781/poster/f84ad994-dd96-4a13-9b68-f2e8fd8df867.png?optimizer=image&width=342",
-   "release_date": "2026-11-27",
-   "date_label": "",
-   "age_rating": "Parental guidance for 7-9",
-   "age": 9,
-   "runtime": "1h 42m",
-   "genres": [
-    "drama"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/tsGVioxq10c",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/do-you-remember-781/backdrop/dbcabf29-5a9d-4baf-955d-83f0bb3812cf.png?optimizer=image&width=1200",
-   "synopsis": "When tragedy erases the past, can love rewrite the future? A sweeping story of music, faith, healing, and redemption. Sometimes the song that leads you home was written long before you ever knew the words.",
-   "director": "",
-   "cast": [],
-   "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
    "id": 713,
    "title": "Dune: Part Three",
    "section": "now",
    "url": "https://www.sterkinekor.com/f/dune-part-three/713",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/poster/e27f0af8-27fe-4d5f-8d56-50e572aa1c47.jpeg?optimizer=image&width=342",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/poster/d3b3e140-70dc-4549-b121-6e63c0db4ed8.jpeg?optimizer=image&width=342",
    "release_date": "2026-12-18",
    "date_label": "",
    "age_rating": "No Under 13's - L V PPS",
@@ -307,7 +218,7 @@
    ],
    "bookable": true,
    "trailer": "https://youtu.be/5rQZ5fWNNEY",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/backdrop/e80e1270-dd17-4ba2-a723-8a832d13288c.jpeg?optimizer=image&width=1200",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/backdrop/49d383fb-614b-47ee-8778-b10b7d9baf8c.jpeg?optimizer=image&width=1200",
    "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
    "director": "",
    "cast": [
@@ -367,49 +278,6 @@
    "tmdb_id": "1400336",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 703,
-   "title": "Heart of the Beast",
-   "section": "now",
-   "url": "https://www.sterkinekor.com/f/heart-of-the-beast/703",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/heart-of-the-beast-703/poster/41c98b08-1488-402d-97d6-cc775f82a423.jpg?optimizer=image&width=342",
-   "release_date": "2026-09-25",
-   "date_label": "",
-   "age_rating": "No Under 13's",
-   "age": 13,
-   "runtime": "1h 42m",
-   "genres": [
-    "adventure"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/ooQ30VtmPAM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/heart-of-the-beast-703/backdrop/5527d3a0-aac5-4f4f-b2ff-0d4b0f53f09b.jpg?optimizer=image&width=1200",
-   "synopsis": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-   "director": "",
-   "cast": [
-    "J.K. Simmons",
-    "Brad Pitt",
-    "Anna Lambe"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt7526136",
-   "tmdb_id": "1263337",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ],
-   "ratings_source": "OMDb (IMDb rating, Rotten Tomatoes), 2026-10-09 16:42",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "value": "7.5"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "value": "85%"
-    }
    ]
   },
   {
@@ -487,30 +355,40 @@
    ]
   },
   {
-   "id": 641,
-   "title": "Samson Et Dalila (Saint-Saëns) - Metropolitan Opera",
+   "id": 804,
+   "title": "Jumanji: Open World",
    "section": "now",
-   "url": "https://www.sterkinekor.com/f/samson-et-dalila-saint-saens-metropolitan-opera/641",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/poster/f7c9ee33-e687-4f8e-a664-a22269e616ff.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-13",
+   "url": "https://www.sterkinekor.com/f/jumanji-open-world/804",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/poster/8ab749bf-161b-4d64-a332-bfb287109d8d.jpeg?optimizer=image&width=342",
+   "release_date": "2026-12-25",
    "date_label": "",
-   "age_rating": "Parental guidance for 10 - 12",
+   "age_rating": "Parental guidance for 10 - 12 - L V",
    "age": 12,
-   "runtime": "3h 54m",
+   "runtime": "2h 01m",
    "genres": [
-    "opera",
-    "art"
+    "adventure"
    ],
    "bookable": true,
-   "trailer": "https://youtu.be/BEGgmm3v0tM",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/samson-et-dalila-saint-saens-metropolitan-opera-641/backdrop/4318a2d5-0e86-456a-bff7-201880d452bb.jpeg?optimizer=image&width=1200",
-   "synopsis": "Sacred, scandalous, and irresistibly alluring, Saint-Saëns’s spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met’s larger-than-life production. Featuring a massive orchestra and chorus and some of opera’s most spellbinding tunes, this masterpiece of French grand opera is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo-soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide.",
+   "trailer": "https://youtu.be/m3hJKJx2vSM",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-804/backdrop/6fd209c2-716a-4f25-95c6-6b268c5b1ca1.jpeg?optimizer=image&width=1200",
+   "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us - as Jumanji breaks free of its console, unleashing its chaos into our world.",
    "director": "",
-   "cast": [],
+   "cast": [
+    "Karen Gillan",
+    "Dwayne Johnson",
+    "Burn Gorman",
+    "Bobby Cannavale",
+    "Jack Black",
+    "Alex Wolff",
+    "Kevin Hart",
+    "Danny DeVito",
+    "Awkwafina",
+    "Lamorne Morris"
+   ],
    "language": "English",
-   "country": "",
-   "imdb_id": "",
-   "tmdb_id": "",
+   "country": "United States",
+   "imdb_id": "tt26735127",
+   "tmdb_id": "1260649",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
@@ -556,87 +434,6 @@
   }
  ],
  "coming_soon": [
-  {
-   "id": 712,
-   "title": "Avengers: Doomsday",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/avengers-doomsday/712",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/poster/298ee386-5425-497e-a5d9-18bf00adfc39.jpg?optimizer=image&width=342",
-   "release_date": "2026-12-18",
-   "date_label": "18 Dec",
-   "age_rating": "No Under 13's - L V (PPS)",
-   "age": 13,
-   "runtime": "2h 46m",
-   "genres": [
-    "adventure",
-    "superhero"
-   ],
-   "bookable": true,
-   "trailer": "https://www.youtube.com/watch?v=M2HRdntayTA",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-712/backdrop/14a562f3-82d5-497b-8e27-be35752f0eaa.jpg?optimizer=image&width=1200",
-   "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\n\nAVENGERS: DOOMSDAY contains several sequences with flashing lights that may affect those who are susceptible to photosensitive epilepsy or have other photosensitivities.",
-   "director": "",
-   "cast": [
-    "Kelsey Grammer",
-    "David Harbour",
-    "Tom Hiddleston",
-    "Ian McKellen",
-    "Vanessa Kirby",
-    "Sebastian Stan",
-    "Channing Tatum",
-    "Patrick Stewart",
-    "Paul Rudd",
-    "Anthony Mackie"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt21357150",
-   "tmdb_id": "1003596",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
-  {
-   "id": 713,
-   "title": "Dune: Part Three",
-   "section": "soon",
-   "url": "https://www.sterkinekor.com/f/dune-part-three/713",
-   "poster": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/poster/e27f0af8-27fe-4d5f-8d56-50e572aa1c47.jpeg?optimizer=image&width=342",
-   "release_date": "2026-12-18",
-   "date_label": "18 Dec",
-   "age_rating": "No Under 13's - L V PPS",
-   "age": 13,
-   "runtime": "2h 30m",
-   "genres": [
-    "action",
-    "adventure",
-    "sci fi"
-   ],
-   "bookable": true,
-   "trailer": "https://youtu.be/5rQZ5fWNNEY",
-   "backdrop": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-713/backdrop/e80e1270-dd17-4ba2-a723-8a832d13288c.jpeg?optimizer=image&width=1200",
-   "synopsis": "As Emperor, Paul Atreides grapples with the consequences of his rise to power as political conspiracies and a galaxy-spanning holy war threaten the future he alone can foresee.",
-   "director": "",
-   "cast": [
-    "Josh Brolin",
-    "Léa Seydoux",
-    "Timothée Chalamet",
-    "Rebecca Ferguson",
-    "Javier Bardem",
-    "Jason Momoa",
-    "Anya Taylor-Joy",
-    "Charlotte Rampling",
-    "Robert Pattinson",
-    "Zendaya"
-   ],
-   "language": "English",
-   "country": "United States",
-   "imdb_id": "tt31378509",
-   "tmdb_id": "1170608",
-   "cinemas": [
-    "Ster-Kinekor Garden Route Mall"
-   ]
-  },
   {
    "id": 803,
    "title": "Angry Birds Movie 3, The",
@@ -832,6 +629,46 @@
    "country": "United States",
    "imdb_id": "tt6779038",
    "tmdb_id": "621304",
+   "cinemas": [
+    "Ster-Kinekor Garden Route Mall"
+   ]
+  },
+  {
+   "id": 841,
+   "title": "Ink",
+   "section": "soon",
+   "url": "https://www.sterkinekor.com/f/ink/841",
+   "poster": "https://images.filmgrail.com/mediaserver/movies/ink-841/poster/8c13a15a-6a17-44ac-8c60-d33b4197c4d7.jpg?optimizer=image&width=342",
+   "release_date": "2027-01-22",
+   "date_label": "22 Jan",
+   "age_rating": "TBA",
+   "age": null,
+   "runtime": "1h 40m",
+   "genres": [
+    "drama",
+    "history"
+   ],
+   "bookable": false,
+   "trailer": "https://youtu.be/qKEzhWquv-s",
+   "backdrop": "https://images.filmgrail.com/mediaserver/movies/ink-841/backdrop/eb68b845-8d88-4a41-b742-965683229ee6.jpg?optimizer=image&width=1200",
+   "synopsis": "A group of misfits and visionaries had an idea for a new kind of news - one that would give the people what they want, and would change the face of the world we live in today.",
+   "director": "",
+   "cast": [
+    "Patrick Kennedy",
+    "Christopher Fulford",
+    "Jack O'Connell",
+    "Brian Gleeson",
+    "Jonathan Hyde",
+    "Claire Foy",
+    "Guy Pearce",
+    "Angus Imrie",
+    "Nick Biadon",
+    "Blake Harrison"
+   ],
+   "language": "English",
+   "country": "France, United Kingdom, United States",
+   "imdb_id": "tt37967547",
+   "tmdb_id": "1532610",
    "cinemas": [
     "Ster-Kinekor Garden Route Mall"
    ]
