@@ -1871,9 +1871,9 @@ add(title="Klassieke Klein Karoo Kersfees-konsert 2026",category="concert",start
     source_url="https://celebratio.co.za/klassieke-klein-karoo-kersfees-2026/klassieke-klein-karoo-kersfees-konsert-2026",source_name="Celebratio (official site)",
     alt_sources=["https://www.diehoorn.com/musiek/klassieke-klein-karoo-kersfees-spog-met-top-name-in-die-bedryf/"],
     notes="Tenors Jannie Moolman and Louis Loock and soprano Lynelle Kenned with a classical orchestra under Paul Loeb van Zuilenburg: Christmas carols, classical hits and a singalong. Enquiries: Marita Meyer 082 335 6059.")
-add(title="George Picnic Fiesta – Summer Edition",category="festival",start_date="2026-12-12",time="12:00",town="George",venue="",price_from="R150",
+add(title="George Picnic Fiesta – Summer Edition (moved from 12 Dec)",category="festival",start_date="2027-02-20",time="12:00",town="George",venue="Olympia Skool",price_from="R150",
     ticket_url="https://www.webtickets.co.za/v2/event.aspx?itemid=1604927894",source_url="https://www.webtickets.co.za/v2/event.aspx?itemid=1604927894",source_name="Webtickets",alt_sources=[],
-    notes="Picnic-style day of live music, DJs and dancing (bring cooler box and camping chairs). The Webtickets page gives no street address, so the pin is the George town centre.")
+    notes="Picnic-style day of live music, DJs and dancing (bring cooler box and camping chairs). Originally 12 December 2026; the Webtickets page now shows the new date, Saturday 20 February 2027, 12:00, at Olympia Skool, George (checked 21 Dec 2026).")
 _BL=dict(town="George",venue="Die Bush Lapa (Herold's Bay Eco Resort)",venue_address="Herold's Bay Eco Resort, Oubaai Road, Herold's Bay, George",lat=-34.050556,lng=22.3975,geo_source="nominatim (Herolds Bay village)")
 _BLU="https://www.webticket.co.za/v2/event.aspx?itemid=1606794270"
 for _d,_a in [("2026-12-13","Roan Ash"),("2026-12-14","Sunset Sweatshop"),("2026-12-15","Jan Rhaap & Andriette Norman"),("2026-12-16","Kurt Darren"),("2026-12-18","Francois van Coke"),
@@ -2885,3 +2885,65 @@ add(title="Jo Black LIVE @ Barefoot Market",category="concert",start_date="2026-
     venue="Barefoot Market Stilbaai",venue_address="GK & Waterblom Drive, along the Goukou River, Stilbaai West",price_from="R250 (kids R120)",ticket_url="",
     source_url="https://mystilbaai.co.za/events/",source_name="My Stilbaai events",notes="Jo Black live at the Barefoot Market, Stilbaai West. Tickets: 082 971 6507.",
     lat=-34.344196,lng=21.38359,geo_source="venue (as other Barefoot Market listings)")
+
+# ---- Weekly venue watch 21 Dec 2026 ----
+_WC=dict(town="Wilderness",venue="266 Taaibos Rd, Hoekwil",venue_address="266 Taaibos Rd, Hoekwil, Wilderness, 6560",price_from="R450",source_name="Quicket",alt_sources=["https://www.toodoo.co.za/woodcarving-workshop-in-wilderness/"])
+add(title="Woodcarving workshop in Wilderness (December #2)",category="arts",start_date="2026-12-27",time="09:00-13:00",
+    ticket_url="https://www.quicket.co.za/events/404318-woodcarving-workshop-in-wilderness-december-2/#tickets",
+    source_url="https://www.quicket.co.za/events/404318-woodcarving-workshop-in-wilderness-december-2/",
+    notes="Barefoot Carpenter hand-tool woodcarving and whittling workshop: fundamentals of grain and tools, then free-form carving with heirloom and hand-forged tools. Physically exerting; not for under-10s.",**_WC)
+add(title="Woodcarving workshop in Wilderness (January)",category="arts",start_date="2027-01-04",time="09:00-13:00",
+    ticket_url="https://www.quicket.co.za/events/412417-woodcarving-workshop-in-wilderness-january/#tickets",
+    source_url="https://www.quicket.co.za/events/412417-woodcarving-workshop-in-wilderness-january/",
+    notes="Barefoot Carpenter hand-tool woodcarving and whittling workshop: fundamentals of grain and tools, then free-form carving with heirloom and hand-forged tools. Physically exerting; not for under-10s.",**_WC)
+add(title="Garden Route Junior Bush Camp at Groenvlei",category="nature",start_date="2027-01-03",end_date="2027-01-04",occurrences=["2027-01-03","2027-01-04"],time="",
+    town="Sedgefield",venue="Groenvlei",venue_address="Groenvlei, Sedgefield",price_from="R500 per child (day camp); R1,500 overnight",
+    ticket_url="https://garden-route-junior-adventure-camps.base44.app/select-camp",source_url="https://www.toodoo.co.za/garden-route-junior-bush-camp-at-groenvlei/",source_name="toodoo",alt_sources=[],
+    notes="Screen-free bush adventure for children aged 8 to 13 in the Goukamma Nature Reserve buffer zone near Sedgefield: canoeing, hiking, fishing, archery, animal husbandry, bushcraft and survival skills. toodoo lists Sun 3 Jan 2027 (day camp, R500) and Mon 4 Jan 2027 (overnight, R1,500). Organiser Sasha, 066 299 5087.")
+add(title="Rocks, Docks and Hollyhocks – Three-Day Watercolour Workshop",category="arts",start_date="2027-01-22",end_date="2027-01-24",time="09:00",
+    town="Sedgefield",venue="Zanne's Small Studio",venue_address="Zanne's Small Studio, Sedgefield",price_from="R4,050",
+    ticket_url="",source_url="https://www.toodoo.co.za/rocks-docks-and-hollyhocks-three-day-watercolour-workshop/",source_name="toodoo",alt_sources=[],
+    notes="Three-day watercolour workshop with Grant Wood, facilitated by Zanne Small at her Small Studio in Sedgefield, 22-24 January 2027: coastal landscapes, boats, reflections and flowers. Beginners and enthusiasts; all art materials and lunch included. Bookings: 082 775 1104.")
+add(title="The Honeymooners Live at Field & Vine, Uniondale",category="concert",start_date="2026-12-30",time="13:00",
+    town="George",venue="Field & Vine, Uniondale",venue_address="56 Voortrekker Rd, Uniondale",price_from="Free entry",
+    ticket_url="",source_url="https://stayhappening.com/e/the-honeymooners-live-at-field-andamp-vine-uniondale-wed-30-dec-E2IT078RSEB",source_name="StayHappening (The Honeymooners Band)",alt_sources=[],
+    notes="Poolside party, lunch and hoedown with The Honeymooners from 13:00 on Wednesday 30 December 2026 at Field & Vine, Uniondale (George municipal area). Free entry; bookings essential on +27 64 687 3983. Burger specials.")
+add(title="NYE Party – The Honeymooners Live at Rosie's Steak Bar, Sedgefield",category="concert",start_date="2026-12-31",time="18:00",
+    town="Sedgefield",venue="Rosie's Steak Bar",venue_address="N2, Pinelake, Sedgelinks, Sedgefield",price_from="R140",
+    ticket_url="",source_url="https://stayhappening.com/e/nye-party-the-honeymooners-live-at-rosies-steak-bar-sedgefield-thurs-31-dec-E2IT08T8I7N",source_name="StayHappening (The Honeymooners Band)",alt_sources=[],
+    notes="New Year's Eve party at Rosie's Steak Bar from 18:00: Davey Mac 18:00-20:00, The Honeymooners 20:00-22:00, DJ East from 22:00. R140; tickets from the venue, +27 64 651 6517.",nye=True)
+_GOU=dict(town="Mossel Bay",venue="Gourikwa Nature Reserve",venue_address="Gourikwa Nature Reserve, Mossel Bay",price_from="R150",ticket_url="",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[])
+add(title="Tibetan Singing Bowls at Gourikwa Nature Reserve",category="community",start_date="2026-12-21",end_date="2026-12-30",occurrences=["2026-12-21","2026-12-30"],time="17:00-19:00",
+    source_url="https://visitmosselbay.co.za/event/tibetan-singing-bowls/",
+    notes="Nepalese singing-bowl vibrational sound journey at Gourikwa Nature Reserve, Mon 21 Dec and Wed 30 Dec 2026, 17:00-19:00. R150; bookings close 19 and 28 December respectively. Bring a drink for the boma fire afterwards. Contact +27 87 702 9126.",**_GOU)
+_UMH=dict(town="Mossel Bay",venue="Umhlaba Pottery",venue_address="11 Kloof Street, Mossel Bay",time="10:00-13:00",ticket_url="https://umhlabapottery.co.za/",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[])
+add(title="Ceramic Platters pottery workshop at Umhlaba Pottery",category="arts",start_date="2026-12-22",price_from="R450",
+    source_url="https://visitmosselbay.co.za/event/ceramic-platters/",
+    notes="Handbuilding workshop: make your own ceramic platter, with botanical impressions or your own textures. Beginners welcome; glazed and fired for later collection. Booking essential.",**_UMH)
+add(title="French Butter Bell pottery workshop at Umhlaba Pottery",category="arts",start_date="2026-12-30",price_from="R375",
+    source_url="https://visitmosselbay.co.za/event/french-butter-bell-pottery-workshop/",
+    notes="Handbuilding workshop: make a traditional French butter bell (water base and bell lid) that keeps butter fresh without the fridge. Beginners welcome. Booking essential.",**_UMH)
+add(title="Weave your ceramic basket workshop at Umhlaba Pottery",category="arts",start_date="2027-01-06",price_from="R450",
+    source_url="https://visitmosselbay.co.za/event/weave-your-ceramic-basket-workshop/",
+    notes="Handbuilding workshop: weave a ceramic basket from clay strips. Beginners welcome; glazed and fired for later collection. Booking essential.",**_UMH)
+add(title="iNaturalist Great Southern Bioblitz (Knysna)",category="nature",start_date="2026-12-28",time="08:00-16:00",
+    town="Knysna",venue="Knysna High School Hostel",venue_address="Knysna High School Hostel, Knysna",price_from="R120",
+    ticket_url="",source_url="https://www.visitknysna.co.za/whats-on/events/inaturalist-great-southern-bioblitz/",source_name="Visit Knysna",alt_sources=[],
+    notes="7th iNaturalist Great Southern Bioblitz, recording wildlife observations around Knysna. Organised by Pledge Nature Reserve; contact +27 82 773 4118.")
+add(title="Body Awake Nia & TRE Pop-up",category="community",start_date="2026-12-31",time="07:00-09:00",
+    town="Knysna",venue="Holy Trinity Church Hall, Belvidere",venue_address="Holy Trinity Church Hall, Belvidere, Knysna",price_from="R380",
+    ticket_url="",source_url="https://www.visitknysna.co.za/whats-on/events/body-awake-nia-tre-pop-up/",source_name="Visit Knysna",alt_sources=[],
+    notes="Close out the year with a morning of Nia followed by TRE (tension release exercises), 31 December 2026. Bookings via WhatsApp, +27 79 318 4025 (Cecile); limited spots.")
+add(title="Funfair @ Hart and Bosch Village",category="festive",start_date="2026-12-18",end_date="2027-01-03",time="10:00-20:00",
+    town="Hartenbos",venue="Hart & Bosch Village",venue_address="R102, Hartenbos, 6500",price_from="",
+    ticket_url="",source_url="https://visitmosselbay.co.za/event/funfair-hart-and-bosch-village/",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[],
+    notes="Fun4u Fun Fair at Hart & Bosch Village over the festive holidays, 18 December 2026 to 3 January 2027, 10:00-20:00. Contact 081 444 3410.")
+add(title="Gin in the Garden – Cape Saint Blaize gin tastings",category="festive",start_date="2026-12-14",end_date="2027-01-08",time="10:00-17:00",recurrence="Daily walk-in tastings, 14 Dec 2026 - 8 Jan 2027, 10:00-17:00",
+    town="Mossel Bay",venue="Cape Saint Blaize Gin Distillery (Cafe Gannet)",venue_address="1 Market Street, Mossel Bay, 6500",price_from="",
+    ticket_url="",source_url="https://visitmosselbay.co.za/event/gin-in-the-garden/",source_name="Visit Mossel Bay (tourism calendar)",alt_sources=[],
+    notes="Walk-in gin tasting experience hosted by Cape Saint Blaize Gin Distillery: tutored tastings and sushi, chocolate and food pairings. No bookings required; enter via Market Street at the gin distillery.")
+add(title="Tortoise Tuff 2027 (30 km, 21 km, 10 km & 3 km)",category="funrun",start_date="2027-03-20",time="06:45",
+    town="Sedgefield",venue="Sedgefield Primary School",venue_address="Sedgefield Primary School, Sedgefield",price_from="",
+    ticket_url="",source_url="https://runningcalendar.co.za/events/tortoise-tuff/2027",source_name="RunningCalendar",alt_sources=[],
+    notes="Sedgefield Striders' annual Tortoise Tuff road race, Saturday 20 March 2027 from 06:45 at Sedgefield Primary School: 30 km, 21 km, 10 km and 3 km.",
+    lat=-34.018987,lng=22.808892,geo_source="event page")
